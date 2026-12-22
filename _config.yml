@@ -1,0 +1,6 @@
+title: Market Lab Notes
+description: A side project on rule-based tools for Indian markets. Methods, code and old data. Not investment advice.
+theme: jekyll-theme-minimal
+exclude:
+  - ipo-listing-gains/backtest/tests/
+  - ipo-listing-gains/backtest/out/
