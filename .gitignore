@@ -16,3 +16,6 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Price data fetched by the backtest scripts (not redistributed)
+ipo-listing-gains/backtest/out/

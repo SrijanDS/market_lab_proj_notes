@@ -1,0 +1,9 @@
+name,listed,issue_price,qib_ex_anchor,total_sub,final_gmp_pct,gmp_source,yahoo_symbol,split_factor
+Example Co A,2022-03-10,100,45.2,30.1,40.0,sample,,1
+Example Co B,2022-06-15,250,2.1,1.5,0.0,sample,,1
+Example Co C,2023-01-20,180,12.0,9.8,18.0,sample,,1
+Example Co D,2023-08-05,320,80.5,60.2,55.0,sample,,1
+Example Co E,2024-02-11,90,5.0,3.0,12.0,sample,,1
+Example Co F,2024-11-30,410,25.0,14.0,16.0,sample,,1
+Example Co G,2025-05-02,150,1.2,1.1,-2.0,sample,,1
+Example Co H,2026-12-01,200,50.0,40.0,30.0,sample,,1

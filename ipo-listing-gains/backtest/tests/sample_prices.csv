@@ -1,0 +1,9 @@
+name,listing_open_pct,day1_close_pct,close_1w_pct,close_2w_pct,close_1m_pct
+Example Co A,38.0,40.0,35.0,30.0,28.0
+Example Co B,-4.0,-6.0,-8.0,-9.0,-10.0
+Example Co C,-3.0,1.0,2.0,0.0,-1.0
+Example Co D,62.0,70.0,65.0,60.0,55.0
+Example Co E,9.0,7.0,5.0,4.0,6.0
+Example Co F,14.0,12.0,10.0,9.0,8.0
+Example Co G,-7.0,-9.0,-11.0,-12.0,-15.0
+Example Co H,25.0,22.0,20.0,18.0,15.0
