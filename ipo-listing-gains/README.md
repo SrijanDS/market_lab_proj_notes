@@ -1,21 +1,23 @@
 # IPO listing gains: a rule-based study
 
-> Educational study of historical data. Not a recommendation on any IPO. See the [DISCLAIMER](../DISCLAIMER.md).
+> This is a study of old data. It doesn't recommend any IPO. See the [DISCLAIMER](../DISCLAIMER.md).
 
-**Question:** using only information that is public on the last day of bidding, can a simple rule separate Indian mainboard IPOs that tend to list well from those that don't?
+**The question:** using only what's public on the last day of bidding, can a simple rule tell apart the Indian mainboard IPOs that tend to open well on listing day from the ones that don't?
 
-**Rule studied:** on the closing day,
+**The rule I tested:** on the closing day,
 
-1. grey market premium (GMP) is at least 15% of the upper price band, and
-2. QIB subscription, excluding the anchor portion, is at least 10x.
+1. the grey market premium (GMP) is at least 15% of the upper price band, and
+2. QIB subscription, leaving out the anchor portion, is at least 10x.
 
-The outcome measured is the listing-day open price versus the issue price.
+I measure each IPO by its listing-day open price against its issue price.
 
-## Coming here
+## What's here so far
 
-- `method.md`: definitions, data sources and assumptions
-- `backtest/`: code to rebuild the dataset and reproduce the results
-- `results.md`: results by year and GMP band, plus the losing cases
-- `rejected-rules.md`: variations that were tested and dropped
+| Page | What it covers | Status |
+|---|---|---|
+| [Method](method.md) | The rule, the definitions, where the data comes from and where it can go wrong | Done |
+| [Backtest code](backtest/) | Two scripts that rebuild the results on your own machine | Done |
+| Results | How the rule did by year and by GMP band, and every pick that lost money | Next |
+| Rejected rules | Versions of the rule I tested and dropped, and why | Coming |
 
-All price-based results use data at least 3 months old.
+Every result uses IPOs that listed at least 3 months earlier, up to September 2026.
