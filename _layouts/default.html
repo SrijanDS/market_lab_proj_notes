@@ -6,6 +6,14 @@
   <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header">
@@ -16,6 +24,9 @@
         <a href="{{ '/ipo-listing-gains/' | relative_url }}">IPO study</a>
         <a href="https://github.com/SrijanDS/market_lab_proj_notes">GitHub</a>
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+        <span class="icon-moon" aria-hidden="true">☾</span><span class="icon-sun" aria-hidden="true">☀</span>
+      </button>
     </div>
   </header>
 
@@ -30,5 +41,22 @@
       <p>Code under the MIT License · Built by Srijan</p>
     </div>
   </footer>
+  <script>
+    (function () {
+      var root = document.documentElement, btn = document.querySelector('.theme-toggle');
+      function label() {
+        var dark = root.getAttribute('data-theme') === 'dark';
+        btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        btn.title = dark ? 'Light mode' : 'Dark mode';
+      }
+      label();
+      btn.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        label();
+      });
+    })();
+  </script>
 </body>
 </html>
