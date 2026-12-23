@@ -1,6 +1,5 @@
 # IPO listing gains: a rule-based study
 
-> This is a study of old data. It doesn't recommend any IPO. See the [DISCLAIMER](../DISCLAIMER.md).
 
 **The question:** using only what's public on the last day of bidding, can a simple rule tell apart the Indian mainboard IPOs that tend to open well on listing day from the ones that don't?
 
@@ -11,13 +10,13 @@
 
 I measure each IPO by its listing-day open price against its issue price.
 
-## What's here so far
+## The parts
 
-| Page | What it covers | Status |
-|---|---|---|
-| [Method](method.md) | The rule, the definitions, where the data comes from and where it can go wrong | Done |
-| [Backtest code](backtest/) | Two scripts that rebuild the results on your own machine | Done |
-| Results | How the rule did by year and by GMP band, and every pick that lost money | Next |
-| Rejected rules | Versions of the rule I tested and dropped, and why | Coming |
+<ul class="parts">
+  <li><a href="method"><span>Method: the rule, the data and where it can go wrong</span><span class="go">Read →</span></a></li>
+  <li><a href="backtest/"><span>Backtest code: rebuild the results yourself</span><span class="go">Read →</span></a></li>
+  <li><span class="later"><span>Results: how the rule did by year and by GMP band</span><span class="when">Next</span></span></li>
+  <li><span class="later"><span>Rejected rules: what I tested and dropped</span><span class="when">Coming</span></span></li>
+</ul>
 
 Every result uses IPOs that listed at least 3 months earlier, up to September 2026.

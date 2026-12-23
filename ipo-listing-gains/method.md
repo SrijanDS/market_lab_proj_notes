@@ -1,6 +1,5 @@
 # Method: the IPO listing-gains rule
 
-> Educational study of historical data. Not a recommendation on any IPO. See the [DISCLAIMER](../DISCLAIMER.md).
 
 ## The question
 

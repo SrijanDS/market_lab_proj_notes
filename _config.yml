@@ -1,6 +1,17 @@
 title: Market Lab Notes
-description: A side project on rule-based tools for Indian markets. Methods, code and old data. Not investment advice.
-theme: jekyll-theme-minimal
+description: Simple rule-based tools for Indian markets, tested on old data. A learning project, not investment advice.
+baseurl: /market_lab_proj_notes
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 exclude:
   - ipo-listing-gains/backtest/tests/
   - ipo-listing-gains/backtest/out/
+  - LICENSE
