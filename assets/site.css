@@ -113,3 +113,10 @@ a.card:hover .button { filter: brightness(0.9); }
 .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 22px 0 40px; }
 .site-footer p { margin: 0 0 8px; }
 .site-footer a { color: var(--muted); }
+
+/* Tables on phones: smaller and tighter so all columns fit */
+@media (max-width: 560px) {
+  .page table { font-size: 13px; }
+  .page th, .page td { padding: 7px 5px; }
+  .page td:not(:first-child), .page th:not(:first-child) { white-space: nowrap; }
+}

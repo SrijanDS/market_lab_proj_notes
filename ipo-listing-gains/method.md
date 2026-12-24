@@ -48,5 +48,5 @@ Otherwise it **fails**. The outcome measured is the **listing-day open price ver
 
 ## What comes next
 
-- `results.md`: how the rule did, by year and by GMP band, including the cases that lost money.
-- `rejected-rules.md`: variations that were tested and dropped.
+- [Results](results): how the rule did, by year and by GMP band, including the cases that lost money.
+- [Rejected rules](rejected-rules): variations that were tested and dropped.
