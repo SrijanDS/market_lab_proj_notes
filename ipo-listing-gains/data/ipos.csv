@@ -1,0 +1,446 @@
+name,listed,issue_price,qib_ex_anchor,final_gmp_pct,gmp_source,yahoo_symbol,split_factor
+Apollo Micro Systems,2018-01-22,275,103.83,78.9,ipoguru/ipostation/upstox,APOLLO.NS,10.0
+Newgen Software Technologies,2018-01-29,245,15.8,5.1,ipoguru/ipostation/upstox,NEWGEN.NS,2.0
+Amber Enterprises India,2018-01-30,859,175.82,47.1,ipoguru/ipostation/upstox,AMBER.NS,1.0
+Galaxy Surfactants,2018-02-08,1480,54.27,4.6,ipoguru/ipostation/upstox,GALAXYSURF.NS,1.0
+H.G.Infra Engineering,2018-03-09,270,8.4,6.5,ipoguru/ipostation/upstox,HGINFRA.NS,1.0
+Bandhan Bank,2018-03-27,375,38.68,8.5,ipoguru/ipostation/upstox,BANDHANBNK.NS,1.0
+Sandhar Technologies,2018-04-02,332,14.49,11.1,ipoguru/ipostation/upstox,SANDHAR.NS,1.0
+IndoStar Capital Finance,2018-05-21,572,16.05,5.6,ipoguru/ipostation/upstox,INDOSTAR.NS,1.0
+Fine Organic Industries,2018-07-02,783,12.85,4.7,ipoguru/ipostation/upstox,FINEORG.NS,1.0
+RITES,2018-07-02,185,71.71,20.0,ipoguru/ipostation/upstox,RITES.NS,2.25
+Varroc Engineering,2018-07-06,967,9.15,2.8,ipoguru/ipostation/upstox,VARROC.NS,1.0
+IRCON International,2018-09-28,475,12.29,1.9,ipoguru/ipostation/upstox,IRCON.NS,10.0
+Metropolis Healthcare,2019-04-15,880,8.88,5.3,ipoguru/ipostation/upstox,METROPOLIS.NS,4.0
+Polycab India,2019-04-16,538,93.09,14.3,ipoguru/ipostation/upstox,POLYCAB.NS,1.0
+Neogen Chemicals,2019-05-08,215,30.42,21.9,ipoguru/ipostation/upstox,NEOGEN.NS,1.0
+Affle (India),2019-08-08,745,54.93,27.5,ipoguru/ipostation/upstox,AFFLE.NS,5.0
+CSB Bank,2019-12-04,195,62.18,31.8,ipoguru/ipostation/upstox,CSBBANK.NS,1.0
+SBI Cards & Payment Services,2020-03-16,755,56.66,4.2,ipoguru/ipostation/upstox,SBICARD.NS,1.0
+Route Mobile,2020-09-21,350,91.06,88.57,InvestorGain dataset,ROUTE.NS,1.0
+Chemcon Speciality Chemicals,2020-10-01,340,113.4,91.18,InvestorGain dataset,CHEMCON.NS,1.0
+Computer Age Management Services (CAMS),2020-10-01,1230,73.18,26.67,InvestorGain dataset,CAMS.NS,5.0
+Angel Broking,2020-10-05,306,5.76,-1.63,InvestorGain dataset,ANGELONE.NS,10.0
+Mazagon Dock Shipbuilders,2020-10-12,145,89.71,63.45,InvestorGain dataset,MAZDOCK.NS,2.0
+UTI Asset Management Co.,2020-10-12,554,3.34,-2.71,InvestorGain dataset,UTIAMC.NS,1.0
+Likhitha Infrastructure,2020-10-15,120,21.99,5.0,InvestorGain dataset,LIKHITHA.NS,2.0
+Equitas Small Finance Bank,2020-11-02,33,3.87,3.03,InvestorGain dataset,EQUITASBNK.NS,1.0
+Gland Pharma,2020-11-20,1500,6.4,7.87,InvestorGain dataset,GLAND.NS,1.0
+Burger King India,2020-12-14,60,86.48,71.67,InvestorGain dataset,RBA.NS,1.0
+Mrs. Bectors Food Specialities,2020-12-24,288,178.08,74.65,InvestorGain dataset,BECTORFOOD.NS,5.0
+Antony Waste Handling Cell,2021-01-01,315,9.67,55.56,InvestorGain dataset,AWHCL.NS,1.0
+Indian Railway Finance Corp. (IRFC),2021-01-29,26,3.78,1.73,InvestorGain dataset,IRFC.NS,1.0
+Indigo Paints,2021-02-02,1490,189.57,50.34,InvestorGain dataset,INDIGOPNTS.NS,1.0
+Home First Finance Co. India,2021-02-03,518,52.63,23.17,InvestorGain dataset,HOMEFIRST.NS,1.0
+Stove Kraft,2021-02-05,385,8.02,9.09,InvestorGain dataset,STOVEKRAFT.NS,1.0
+Nureca,2021-02-25,400,3.14,28.75,InvestorGain dataset,NURECA.NS,1.0
+RailTel Corp. of India,2021-02-26,94,65.14,10.64,InvestorGain dataset,RAILTEL.NS,1.0
+Heranba Industries,2021-03-05,627,67.45,43.06,InvestorGain dataset,HERANBA.NS,1.0
+MTAR Technologies,2021-03-15,575,164.99,100.87,InvestorGain dataset,MTARTECH.NS,1.0
+Easy Trip Planners,2021-03-19,187,77.95,82.89,InvestorGain dataset,EASEMYTRIP.NS,32.0
+Anupam Rasayan India,2021-03-24,555,65.99,12.97,InvestorGain dataset,ANURAS.NS,1.0
+Craftsman Automation,2021-03-25,1490,5.21,2.01,InvestorGain dataset,CRAFTSMAN.NS,1.0
+Laxmi Organic Industries,2021-03-25,130,176.79,50.0,InvestorGain dataset,LXCHEM.NS,1.0
+Kalyan Jewellers India,2021-03-26,87,2.79,-5.75,InvestorGain dataset,KALYANKJIL.NS,1.0
+Suryoday Small Finance Bank,2021-03-26,305,2.18,-3.28,InvestorGain dataset,SURYODAY.NS,1.0
+Nazara Technologies,2021-03-30,1101,103.77,67.21,InvestorGain dataset,NAZARA.NS,8.0
+Shyam Metalics & Energy,2021-06-24,306,157.29,43.14,InvestorGain dataset,SHYAMMETL.NS,1.0
+Sona BLW Precision Forgings,2021-06-24,291,3.54,1.03,InvestorGain dataset,SONACOMS.NS,1.0
+Dodla Dairy,2021-06-28,428,84.88,18.69,InvestorGain dataset,DODLA.NS,1.0
+Krishna Institute of Medical Sciences (KIMS),2021-06-28,825,5.26,9.09,InvestorGain dataset,KIMS.NS,5.0
+India Pesticides,2021-07-05,296,43.84,11.82,InvestorGain dataset,IPL.NS,1.0
+Clean Science & Technology,2021-07-19,900,159.93,68.89,InvestorGain dataset,CLEAN.NS,1.0
+G R Infraprojects,2021-07-19,837,168.58,65.11,InvestorGain dataset,GRINFRA.NS,1.0
+Zomato,2021-07-23,76,54.71,28.29,InvestorGain dataset,ETERNAL.NS,1.0
+Tatva Chintan Pharma Chem,2021-07-29,1083,186.96,104.34,InvestorGain dataset,TATVA.NS,1.0
+Glenmark Life Sciences,2021-08-06,720,37.3,12.5,InvestorGain dataset,ALIVUS.NS,1.0
+Rolex Rings,2021-08-09,900,143.58,50.56,InvestorGain dataset,ROLEXRINGS.NS,10.0
+Devyani International,2021-08-16,90,95.27,64.44,InvestorGain dataset,DEVYANI.NS,1.0
+Exxaro Tiles,2021-08-16,120,17.67,4.17,InvestorGain dataset,EXXARO.NS,10.0
+Krsnaa Diagnostics,2021-08-16,954,49.83,31.45,InvestorGain dataset,KRSNAA.NS,1.0
+Windlas Biotech,2021-08-16,460,24.1,17.39,InvestorGain dataset,WINDLAS.NS,1.0
+CarTrade Tech,2021-08-20,1618,35.45,9.89,InvestorGain dataset,CARTRADE.NS,1.0
+Nuvoco Vistas Corp.,2021-08-23,570,4.3,0.88,InvestorGain dataset,NUVOCO.NS,1.0
+Aptus Value Housing Finance India,2021-08-24,353,32.41,-1.42,InvestorGain dataset,APTUS.NS,1.0
+Chemplast Sanmar,2021-08-24,541,2.75,-1.48,InvestorGain dataset,CHEMPLASTS.NS,1.0
+Ami Organics,2021-09-14,610,86.02,22.95,InvestorGain dataset,ACUTAAS.NS,2.0
+Vijaya Diagnostic Centre,2021-09-14,531,13.07,-1.32,InvestorGain dataset,VIJAYA.NS,1.0
+Sansera Engineering,2021-09-24,744,26.47,5.38,InvestorGain dataset,SANSERA.NS,1.0
+Paras Defence & Space Technologies,2021-10-01,175,175.39,128.57,InvestorGain dataset,PARAS.NS,1.0
+Aditya Birla Sun Life AMC,2021-10-11,712,10.36,5.34,InvestorGain dataset,ABSLAMC.NS,1.0
+FSN E-Commerce Ventures (Nykaa),2021-11-10,1125,92.17,66.22,InvestorGain dataset,NYKAA.NS,6.0
+PB Fintech,2021-11-15,980,27.52,13.67,InvestorGain dataset,POLICYBZR.NS,1.0
+S.J.S. Enterprises,2021-11-15,542,1.45,12.73,InvestorGain dataset,SJS.NS,1.0
+Sigachi Industries,2021-11-15,163,86.51,128.83,InvestorGain dataset,SIGACHI.NS,10.0
+One 97 Communications (Paytm),2021-11-18,2150,2.88,-0.7,InvestorGain dataset,PAYTM.NS,1.0
+Sapphire Foods India,2021-11-18,1180,7.5,8.47,InvestorGain dataset,SAPPHIRE.NS,5.0
+Latent View Analytics,2021-11-23,197,150.42,142.13,InvestorGain dataset,LATENTVIEW.NS,1.0
+Tarsons Products,2021-11-26,662,115.77,26.44,InvestorGain dataset,TARSONS.NS,1.0
+Go Fashion (India),2021-11-30,690,100.73,73.91,InvestorGain dataset,GOCOLORS.NS,1.0
+Star Health & Allied Insurance,2021-12-10,900,1.0,-5.56,InvestorGain dataset,STARHEALTH.NS,1.0
+Tega Industries,2021-12-13,453,215.45,61.81,InvestorGain dataset,TEGA.NS,1.0
+Anand Rathi Wealth,2021-12-14,550,2.5,8.91,InvestorGain dataset,ANANDRATHI.NS,4.0
+Rategain Travel Technologies,2021-12-17,425,8.42,4.35,InvestorGain dataset,RATEGAIN.NS,1.0
+Shriram Properties,2021-12-20,118,1.93,-8.47,InvestorGain dataset,SHRIRAMPPS.NS,1.0
+C.E. Info Systems (MapmyIndia),2021-12-21,1033,196.36,53.24,InvestorGain dataset,MAPMYINDIA.NS,1.0
+Metro Brands,2021-12-22,500,8.49,-11.0,InvestorGain dataset,METROBRAND.NS,1.0
+Medplus Health Services,2021-12-23,796,114.19,16.96,InvestorGain dataset,MEDPLUS.NS,1.0
+Data Patterns (India),2021-12-24,585,185.9,56.41,InvestorGain dataset,DATAPATTNS.NS,1.0
+HP Adhesives,2021-12-27,274,1.82,32.85,InvestorGain dataset,HPAL.NS,5.0
+Supriya Lifescience,2021-12-28,274,32.91,47.45,InvestorGain dataset,SUPRIYA.NS,1.0
+CMS Info Systems,2021-12-31,216,2.09,-3.7,InvestorGain dataset,CMSINFO.NS,1.0
+Adani Wilmar,2022-02-08,230,6.04,10.0,InvestorGain dataset,AWL.NS,1.0
+Vedant Fashions,2022-02-16,866,7.49,-2.31,InvestorGain dataset,MANYAVAR.NS,1.0
+Uma Exports,2022-04-07,68,2.95,10.7,InvestorGain dataset,UMAEXPORTS.NS,1.0
+Veranda Learning Solutions,2022-04-11,137,2.13,10.95,InvestorGain dataset,VERANDA.NS,1.0
+Hariom Pipe Industries,2022-04-13,153,1.91,16.34,InvestorGain dataset,HARIOMPIPE.NS,1.0
+Campus Activewear,2022-05-09,292,152.04,13.7,InvestorGain dataset,CAMPUS.NS,1.0
+Rainbow Children's Medicare,2022-05-10,542,38.9,1.85,InvestorGain dataset,RAINBOW.NS,1.0
+Life Insurance Corp. of India (LIC),2022-05-17,949,2.83,-2.11,InvestorGain dataset,LICI.NS,2.0
+Prudent Corporate Advisory Services,2022-05-20,630,1.26,3.17,InvestorGain dataset,PRUDENT.NS,1.0
+Delhivery,2022-05-24,487,2.8,-1.03,InvestorGain dataset,DELHIVERY.NS,1.0
+Venus Pipes & Tubes,2022-05-24,326,12.02,7.98,InvestorGain dataset,VENUSPIPES.NS,1.0
+Paradeep Phosphates,2022-05-27,42,3.4,1.0,InvestorGain dataset,PARADEEP.NS,1.0
+Ethos,2022-05-30,878,1.86,-0.34,InvestorGain dataset,ETHOSLTD.NS,1.0
+eMudhra,2022-06-01,256,3.93,1.0,InvestorGain dataset,EMUDHRA.NS,1.0
+Aether Industries,2022-06-03,642,19.36,5.45,InvestorGain dataset,AETHER.NS,1.0
+Syrma SGS Technology,2022-08-26,220,98.07,25.0,InvestorGain dataset,SYRMA.NS,1.0
+Dreamfolks Services,2022-09-06,326,70.53,45.4,InvestorGain dataset,DREAMFOLKS.NS,1.0
+Tamilnad Mercantile Bank,2022-09-15,510,1.62,2.29,InvestorGain dataset,TMB.NS,1.0
+Harsha Engineers International,2022-09-26,330,187.34,49.09,InvestorGain dataset,HARSHA.NS,1.0
+Electronics Mart India,2022-10-17,59,178.63,50.85,InvestorGain dataset,EMIL.NS,1.0
+Tracxn Technologies,2022-10-20,80,1.66,-3.75,InvestorGain dataset,TRACXN.NS,1.0
+Fusion Micro Finance,2022-11-15,368,8.53,-0.54,InvestorGain dataset,FUSION.NS,1.0
+Bikaji Foods International,2022-11-16,300,80.63,7.67,InvestorGain dataset,BIKAJI.NS,1.0
+Global Health,2022-11-16,336,29.51,8.33,InvestorGain dataset,MEDANTA.NS,1.0
+Archean Chemical Industries,2022-11-21,407,48.58,30.71,InvestorGain dataset,ACI.NS,1.0
+Five-Star Business Finance,2022-11-21,474,3.51,-0.42,InvestorGain dataset,FIVESTAR.NS,1.0
+Kaynes Technology India,2022-11-22,587,98.68,25.72,InvestorGain dataset,KAYNES.NS,1.0
+Inox Green Energy Services,2022-11-23,65,1.12,-1.54,InvestorGain dataset,INOXGREEN.NS,1.0
+Keystone Realtors,2022-11-24,541,4.04,0.74,InvestorGain dataset,RUSTOMJEE.NS,1.0
+Dharmaj Crop Guard,2022-12-08,237,51.31,20.25,InvestorGain dataset,DHARMAJ.NS,1.0
+Uniparts India,2022-12-12,577,67.14,8.84,InvestorGain dataset,UNIPARTS.NS,1.0
+Sula Vineyards,2022-12-22,357,4.13,-3.36,InvestorGain dataset,SULA.NS,1.0
+Abans Holdings,2022-12-23,270,4.1,1.11,InvestorGain dataset,AFSL.NS,1.0
+Landmark Cars,2022-12-23,506,9.17,-2.96,InvestorGain dataset,LANDMARK.NS,1.0
+KFin Technologies,2022-12-29,366,4.4,-1.37,InvestorGain dataset,KFINTECH.NS,1.0
+Elin Electronics,2022-12-30,247,4.76,-1.62,InvestorGain dataset,ELIN.NS,1.0
+Radiant Cash Management Services,2023-01-04,94,5.01,6.06,InvestorGain dataset,RADIANTCMS.NS,1.0
+Divgi TorqTransfer Systems,2023-03-14,590,7.83,1.19,InvestorGain dataset,DIVGIITTS.NS,1.0
+Global Surfaces,2023-03-23,140,8.95,10.71,InvestorGain dataset,GSLSU.NS,1.0
+Avalon Technologies,2023-04-18,436,3.75,1.95,InvestorGain dataset,AVALON.NS,1.0
+Mankind Pharma,2023-05-09,1080,49.16,12.96,InvestorGain dataset,MANKIND.NS,1.0
+IKIO Lighting,2023-06-16,285,163.06,34.39,InvestorGain dataset,IKIO.NS,1.0
+HMA Agro Industries,2023-07-04,585,1.84,6.84,InvestorGain dataset,HMAAGRO.NS,10.0
+ideaForge Technology,2023-07-07,672,125.81,80.36,InvestorGain dataset,IDEAFORGE.NS,1.0
+Cyient DLM,2023-07-10,265,95.87,62.26,InvestorGain dataset,CYIENTDLM.NS,1.0
+Senco Gold,2023-07-14,317,190.56,31.55,InvestorGain dataset,SENCO.NS,2.0
+Utkarsh Small Finance Bank,2023-07-21,25,135.71,64.4,InvestorGain dataset,UTKARSHBNK.NS,1.0
+Netweb Technologies India,2023-07-27,500,220.69,78.8,InvestorGain dataset,NETWEB.NS,1.0
+Yatharth Hospital & Trauma Care Services,2023-08-07,300,86.37,25.0,InvestorGain dataset,YATHARTH.NS,1.0
+SBFC Finance,2023-08-16,57,203.61,45.61,InvestorGain dataset,SBFC.NS,1.0
+Concord Biotech,2023-08-18,741,67.67,16.46,InvestorGain dataset,CONCORDBIO.NS,2.0
+TVS Supply Chain Solutions,2023-08-23,197,1.37,2.03,InvestorGain dataset,TVSSCS.NS,1.0
+Pyramid Technoplast,2023-08-29,166,9.94,13.25,InvestorGain dataset,PYRAMID.NS,1.0
+Aeroflex Industries,2023-08-31,108,190.97,65.74,InvestorGain dataset,AEROFLEX.NS,1.0
+Vishnu Prakash R. Punglia,2023-09-05,99,171.69,60.61,InvestorGain dataset,VPRPL.NS,1.0
+Ratnaveer Precision Engineering,2023-09-11,98,133.05,45.92,InvestorGain dataset,RATNAVEER.NS,1.0
+Rishabh Instruments,2023-09-11,441,72.54,13.61,InvestorGain dataset,RISHABH.NS,1.0
+Jupiter Life Line Hospitals,2023-09-18,735,187.96,31.7,InvestorGain dataset,JLHL.NS,5.0
+R R Kabel,2023-09-20,1035,52.18,9.76,InvestorGain dataset,RRKABEL.NS,1.0
+EMS,2023-09-21,211,149.98,41.71,InvestorGain dataset,EMSLIMITED.NS,1.0
+SAMHI Hotels,2023-09-22,126,9.18,6.35,InvestorGain dataset,SAMHI.NS,1.0
+Zaggle Prepaid Ocean Services,2023-09-22,164,16.94,6.71,InvestorGain dataset,ZAGGLE.NS,1.0
+Sai Silks (Kalamandir),2023-09-27,222,12.17,3.6,InvestorGain dataset,KALAMANDIR.NS,1.0
+Signatureglobal (India),2023-09-27,385,13.37,12.99,InvestorGain dataset,SIGNATURE.NS,1.0
+JSW Infrastructure,2023-10-03,119,60.12,26.05,InvestorGain dataset,JSWINFRA.NS,1.0
+Manoj Vaibhav Gems N Jewellers,2023-10-03,215,1.08,0.0,InvestorGain dataset,MVGJL.NS,1.0
+Valiant Laboratories,2023-10-06,140,20.83,14.29,InvestorGain dataset,VALIANTLAB.NS,1.0
+Plaza Wires,2023-10-12,54,42.84,42.59,InvestorGain dataset,PLAZACABLE.NS,1.0
+IRM Energy,2023-10-26,505,44.73,4.55,InvestorGain dataset,IRMENERGY.NS,1.0
+Blue Jet Healthcare,2023-11-01,346,13.72,6.36,InvestorGain dataset,BLUEJET.NS,1.0
+Cello World,2023-11-06,648,122.2,24.69,InvestorGain dataset,CELLO.NS,1.0
+Honasa Consumer,2023-11-07,324,11.5,7.72,InvestorGain dataset,HONASA.NS,1.0
+ESAF Small Finance Bank,2023-11-10,60,182.66,26.67,InvestorGain dataset,ESAFSFB.NS,1.0
+ASK Automotive,2023-11-15,282,142.41,9.93,InvestorGain dataset,ASKAUTOLTD.NS,1.0
+Indian Renewable Energy Development Agency (IREDA),2023-11-29,32,104.57,37.5,InvestorGain dataset,IREDA.NS,1.0
+Fedbank Financial Services,2023-11-30,140,3.48,0.0,InvestorGain dataset,FEDFINA.NS,1.0
+Gandhar Oil Refinery (India),2023-11-30,169,129.06,43.2,InvestorGain dataset,GANDHAR.NS,1.0
+Tata Technologies,2023-11-30,500,203.41,85.0,InvestorGain dataset,TATATECH.NS,1.0
+Flair Writing Industries,2023-12-01,304,122.02,44.74,InvestorGain dataset,FLAIR.NS,1.0
+DOMS Industries,2023-12-20,790,122.16,64.56,InvestorGain dataset,DOMS.NS,1.0
+India Shelter Finance Corp.,2023-12-20,493,94.29,31.85,InvestorGain dataset,INDIASHLTR.NS,1.0
+Inox India,2023-12-21,660,147.8,66.67,InvestorGain dataset,INOXINDIA.NS,1.0
+Motisons Jewellers,2023-12-26,55,157.4,127.27,InvestorGain dataset,MOTISONS.NS,10.0
+Muthoot Microfin,2023-12-26,291,18.35,9.28,InvestorGain dataset,MUTHOOTMF.NS,1.0
+Suraj Estate Developers,2023-12-26,360,25.74,4.17,InvestorGain dataset,SURAJEST.NS,1.0
+Credo Brands Marketing,2023-12-27,280,104.95,28.57,InvestorGain dataset,MUFTI.NS,1.0
+Happy Forgings,2023-12-27,850,214.65,27.65,InvestorGain dataset,HAPPYFORGE.NS,1.0
+RBZ Jewellers,2023-12-27,100,13.43,0.0,InvestorGain dataset,RBZJEWEL.NS,1.0
+Azad Engineering,2023-12-28,524,179.64,39.12,InvestorGain dataset,AZAD.NS,1.0
+Innova Captab,2023-12-29,448,116.15,7.14,InvestorGain dataset,INNOVACAP.NS,1.0
+Jyoti CNC Automation,2024-01-16,331,46.37,11.48,InvestorGain dataset,JYOTICNC.NS,1.0
+Medi Assist Healthcare Services,2024-01-23,418,40.14,8.13,InvestorGain dataset,MEDIASSIST.NS,1.0
+EPACK Durable,2024-01-30,230,25.59,2.17,InvestorGain dataset,EPACK.NS,1.0
+Nova AgriTech,2024-01-31,41,81.13,31.71,InvestorGain dataset,NOVAAGRI.NS,1.0
+BLS E-Services,2024-02-06,135,123.3,114.81,InvestorGain dataset,BLSE.NS,2.0
+Apeejay Surrendra Park Hotels,2024-02-12,155,79.23,24.52,InvestorGain dataset,PARKHOTELS.NS,1.0
+Capital Small Finance Bank,2024-02-14,468,6.86,0.0,InvestorGain dataset,CAPITALSFB.NS,1.0
+Jana Small Finance Bank,2024-02-14,414,39.81,3.86,InvestorGain dataset,JSFB.NS,1.0
+Rashi Peripherals,2024-02-14,311,151.45,13.83,InvestorGain dataset,RPTECH.NS,1.0
+Entero Healthcare Solutions,2024-02-16,1258,2.29,0.16,InvestorGain dataset,ENTERO.NS,1.0
+Vibhor Steel Tubes,2024-02-20,151,191.41,92.72,InvestorGain dataset,VSTL.NS,1.0
+Juniper Hotels,2024-02-28,360,3.11,0.0,InvestorGain dataset,JUNIPER.NS,1.0
+GPT Healthcare,2024-02-29,186,17.3,9.14,InvestorGain dataset,GPTHEALTH.NS,1.0
+Exicom Tele-Systems,2024-03-05,142,124.82,112.68,InvestorGain dataset,EXICOM.NS,1.0
+Platinum Industries,2024-03-05,171,151.0,50.88,InvestorGain dataset,PLATIND.NS,1.0
+Mukka Proteins,2024-03-07,28,189.28,125.0,InvestorGain dataset,MUKKA.NS,1.0
+R K SWAMY,2024-03-12,288,20.58,0.0,InvestorGain dataset,RKSWAMY.NS,1.0
+J.G.Chemicals,2024-03-13,221,32.33,2.26,InvestorGain dataset,JGCHEM.NS,1.0
+Gopal Snacks,2024-03-14,401,18.42,-6.23,InvestorGain dataset,GOPAL.NS,1.0
+Popular Vehicles & Services,2024-03-19,295,1.92,0.0,InvestorGain dataset,PVSL.NS,1.0
+Krystal Integrated Services,2024-03-21,715,7.32,8.25,InvestorGain dataset,KRYSTAL.NS,1.0
+SRM Contractors,2024-04-03,210,59.59,33.33,InvestorGain dataset,SRM.NS,1.0
+Bharti Hexacom,2024-04-12,570,48.57,21.93,InvestorGain dataset,BHARTIHEXA.NS,1.0
+JNK India,2024-04-30,415,74.39,31.33,InvestorGain dataset,JNKINDIA.NS,1.0
+Indegene,2024-05-13,452,192.72,67.92,InvestorGain dataset,INDGN.NS,1.0
+Aadhar Housing Finance,2024-05-15,315,76.42,15.24,InvestorGain dataset,AADHARHFC.NS,1.0
+TBO Tek,2024-05-15,920,125.51,38.04,InvestorGain dataset,TBOTEK.NS,1.0
+Go Digit General Insurance,2024-05-23,272,12.56,2.94,InvestorGain dataset,GODIGIT.NS,1.0
+Awfis Space Solutions,2024-05-30,383,116.95,21.93,InvestorGain dataset,AWFIS.NS,1.0
+Kronox Lab Sciences,2024-06-10,136,89.03,20.59,InvestorGain dataset,KRONOX.NS,1.0
+Le Travenues Technology (ixigo),2024-06-18,93,106.73,32.8,InvestorGain dataset,IXIGO.NS,1.0
+Akme Fintrade (India),2024-06-26,120,28.12,13.33,InvestorGain dataset,AFIL.NS,10.0
+DEE Development Engineers,2024-06-26,203,206.54,44.33,InvestorGain dataset,DEEDEV.NS,1.0
+Stanley Lifestyles,2024-06-28,369,215.62,46.88,InvestorGain dataset,STANLEY.NS,1.0
+Allied Blenders & Distillers,2024-07-02,281,53.01,21.0,InvestorGain dataset,ABDL.NS,1.0
+Vraj Iron & Steel,2024-07-03,207,173.99,24.15,InvestorGain dataset,VRAJ.NS,1.0
+Bansal Wire Industries,2024-07-10,256,153.86,27.34,InvestorGain dataset,BANSALWIRE.NS,1.0
+Emcure Pharmaceuticals,2024-07-10,1008,191.24,29.76,InvestorGain dataset,EMCURE.NS,1.0
+Sanstar,2024-07-26,95,145.68,25.26,InvestorGain dataset,SANSTAR.NS,1.0
+Akums Drugs & Pharmaceuticals,2024-08-06,679,90.09,6.33,InvestorGain dataset,AKUMS.NS,1.0
+Ceigall India,2024-08-08,401,31.26,4.36,InvestorGain dataset,CEIGALL.NS,1.0
+Ola Electric Mobility,2024-08-09,76,5.53,-3.95,InvestorGain dataset,OLAELEC.NS,1.0
+Brainbees Solutions (FirstCry),2024-08-13,465,19.3,18.71,InvestorGain dataset,FIRSTCRY.NS,1.0
+Unicommerce eSolutions,2024-08-13,108,138.75,63.89,InvestorGain dataset,UNIECOM.NS,1.0
+Saraswati Saree Depot,2024-08-20,160,64.12,25.0,InvestorGain dataset,SSDL.NS,1.0
+Interarch Building Products,2024-08-26,900,197.29,35.56,InvestorGain dataset,INTERARCH.NS,4.5
+Orient Technologies,2024-08-28,206,188.79,46.12,InvestorGain dataset,ORIENTTECH.NS,1.0
+Premier Energies,2024-09-03,450,212.42,108.22,InvestorGain dataset,PREMIERENE.NS,1.0
+ECOS (India) Mobility & Hospitality,2024-09-04,334,136.85,37.72,InvestorGain dataset,ECOSMOBLTY.NS,1.0
+Baazar Style Retail,2024-09-06,389,81.83,8.48,InvestorGain dataset,STYLEBAAZA.NS,1.0
+Gala Precision Engineering,2024-09-09,529,232.54,46.31,InvestorGain dataset,GALAPREC.NS,1.0
+Shree Tirupati Balajee Agro Trading,2024-09-12,83,150.87,32.53,InvestorGain dataset,BALAJEE.NS,1.0
+Bajaj Housing Finance,2024-09-16,70,222.05,107.14,InvestorGain dataset,BAJAJHFL.NS,1.0
+Kross,2024-09-16,240,24.55,10.21,InvestorGain dataset,KROSS.NS,1.0
+Tolins Tyres,2024-09-16,226,26.72,13.27,InvestorGain dataset,TOLINS.NS,1.0
+P N Gadgil Jewellers,2024-09-17,480,144.05,63.23,InvestorGain dataset,PNGJL.NS,1.0
+Arkade Developers,2024-09-24,128,172.6,49.22,InvestorGain dataset,ARKADE.NS,1.0
+Northern Arc Capital,2024-09-24,263,242.73,49.81,InvestorGain dataset,NORTHARC.NS,1.0
+Western Carriers (India),2024-09-24,172,28.81,9.3,InvestorGain dataset,WCIL.NS,1.0
+Manba Finance,2024-09-30,120,148.55,27.5,InvestorGain dataset,MANBA.NS,1.0
+KRN Heat Exchanger & Refrigeration,2024-10-03,220,253.04,112.73,InvestorGain dataset,KRN.NS,1.0
+Diffusion Engineers,2024-10-04,168,95.74,34.52,InvestorGain dataset,DIFFNKG.NS,1.0
+Garuda Construction & Engineering,2024-10-15,95,1.34,0.0,InvestorGain dataset,GARUDA.NS,1.0
+Hyundai Motor India,2024-10-22,1960,6.97,2.45,InvestorGain dataset,HYUNDAI.NS,1.0
+Deepak Builders & Engineers India,2024-10-28,203,13.91,15.76,InvestorGain dataset,DBEIL.NS,10.0
+Waaree Energies,2024-10-28,1503,215.03,84.83,InvestorGain dataset,WAAREEENER.NS,1.0
+Godavari Biorefineries,2024-10-30,352,2.76,1.42,InvestorGain dataset,GODAVARIB.NS,1.0
+Afcons Infrastructure,2024-11-04,463,4.2,3.24,InvestorGain dataset,AFCONS.NS,1.0
+Sagility India,2024-11-12,30,3.52,1.0,InvestorGain dataset,SAGILITY.NS,1.0
+ACME Solar Holdings,2024-11-13,289,3.72,-1.38,InvestorGain dataset,ACMESOLAR.NS,1.0
+Swiggy,2024-11-13,390,6.02,0.0,InvestorGain dataset,SWIGGY.NS,1.0
+Niva Bupa Health Insurance,2024-11-14,74,2.17,1.35,InvestorGain dataset,NIVABUPA.NS,1.0
+Zinka Logistics Solutions,2024-11-22,273,2.72,0.0,InvestorGain dataset,BLACKBUCK.NS,1.0
+NTPC Green Energy,2024-11-27,108,3.51,0.93,InvestorGain dataset,NTPCGREEN.NS,1.0
+Enviro Infra Engineers,2024-11-29,148,157.05,38.51,InvestorGain dataset,EIEL.NS,1.0
+Suraksha Diagnostic,2024-12-06,441,1.74,2.95,InvestorGain dataset,SURAKSHA.NS,1.0
+One Mobikwik Systems,2024-12-18,279,125.82,57.35,InvestorGain dataset,MOBIKWIK.NS,1.0
+Sai Life Sciences,2024-12-18,549,29.78,13.11,InvestorGain dataset,SAILIFE.NS,1.0
+Vishal Mega Mart,2024-12-18,78,85.11,28.21,InvestorGain dataset,VMM.NS,1.0
+Inventurus Knowledge Solutions,2024-12-19,1329,80.64,31.68,InvestorGain dataset,IKS.NS,1.0
+Concord Enviro Systems,2024-12-27,701,16.73,19.69,InvestorGain dataset,CEWATER.NS,1.0
+DAM Capital Advisors,2024-12-27,283,166.33,50.53,InvestorGain dataset,DAMCAPITAL.NS,1.0
+Mamata Machinery,2024-12-27,243,235.88,107.0,InvestorGain dataset,MAMATA.NS,1.0
+Sanathan Textiles,2024-12-27,321,79.59,27.1,InvestorGain dataset,SANATHAN.NS,1.0
+Transrail Lighting,2024-12-27,432,197.41,38.19,InvestorGain dataset,TRANSRAILL.NS,1.0
+Senores Pharmaceuticals,2024-12-30,391,97.84,72.63,InvestorGain dataset,SENORES.NS,1.0
+Ventive Hospitality,2024-12-30,643,9.58,10.89,InvestorGain dataset,VENTIVE.NS,1.0
+Unimech Aerospace & Manufacturing,2024-12-31,785,334.68,79.62,InvestorGain dataset,UNIMECH.NS,1.0
+Indo Farm Equipment,2025-01-07,215,242.4,35.35,InvestorGain dataset,INDOFARM.NS,1.0
+Quadrant Future Tek,2025-01-14,290,139.77,41.38,InvestorGain dataset,QUADFUTURE.NS,1.0
+Laxmi Dental,2025-01-20,428,110.38,33.88,InvestorGain dataset,LAXMIDENTL.NS,1.0
+Stallion India Fluorochemicals,2025-01-23,90,172.93,38.89,InvestorGain dataset,STALLION.NS,1.0
+Denta Water & Infra Solutions,2025-01-29,294,236.94,24.83,InvestorGain dataset,DENTA.NS,1.0
+Dr. Agarwal's Health Care,2025-02-04,402,4.41,-1.0,InvestorGain dataset,AGARWALEYE.NS,1.0
+Ajax Engineering,2025-02-17,629,13.04,-0.48,InvestorGain dataset,AJAXENGG.NS,1.0
+Hexaware Technologies,2025-02-19,708,9.55,0.0,InvestorGain dataset,HEXT.NS,1.0
+Quality Power Electrical Equipments,2025-02-24,425,1.03,-2.35,InvestorGain dataset,QPOWER.NS,1.0
+Ather Energy,2025-05-06,321,1.76,4.36,InvestorGain dataset,ATHERENERG.NS,1.0
+Borana Weaves,2025-05-27,216,85.53,19.91,InvestorGain dataset,BORANA.NS,1.0
+Belrise Industries,2025-05-28,90,112.63,23.33,InvestorGain dataset,BELRISE.NS,1.0
+Aegis Vopak Terminals,2025-06-02,235,3.47,-0.43,InvestorGain dataset,AEGISVOPAK.NS,1.0
+Schloss Bangalore,2025-06-02,435,7.82,0.46,InvestorGain dataset,THELEELA.NS,1.0
+Prostarm Info Systems,2025-06-03,105,102.67,11.43,InvestorGain dataset,PROSTARM.NS,1.0
+Scoda Tubes,2025-06-04,140,72.97,14.29,InvestorGain dataset,SCODATUBES.NS,1.0
+Oswal Pumps,2025-06-20,614,88.55,6.68,InvestorGain dataset,OSWALPUMPS.NS,1.0
+Ellenbarrie Industrial Gases,2025-07-01,400,63.13,14.25,InvestorGain dataset,ELLEN.NS,1.0
+Globe Civil Projects,2025-07-01,71,82.13,38.03,InvestorGain dataset,GLOBECIVIL.NS,1.0
+Kalpataru,2025-07-01,414,3.12,0.36,InvestorGain dataset,KALPATARU.NS,1.0
+HDB Financial Services,2025-07-02,740,58.64,9.59,InvestorGain dataset,HDBFS.NS,1.0
+Sambhv Steel Tubes,2025-07-02,82,66.36,17.07,InvestorGain dataset,SAMBHV.NS,1.0
+Indogulf Cropsciences,2025-07-03,111,34.18,16.22,InvestorGain dataset,IGCL.NS,1.0
+Crizac,2025-07-09,245,141.27,16.94,InvestorGain dataset,CRIZAC.NS,1.0
+Travel Food Services,2025-07-14,1100,8.1,2.27,InvestorGain dataset,TRAVELFOOD.NS,1.0
+Smartworks Coworking Spaces,2025-07-17,407,24.92,6.14,InvestorGain dataset,SMARTWORKS.NS,1.0
+Anthem Biosciences,2025-07-21,570,192.8,31.05,InvestorGain dataset,ANTHEM.NS,1.0
+GNG Electronics,2025-07-30,237,275.75,37.97,InvestorGain dataset,EBGNG.NS,1.0
+Indiqube Spaces,2025-07-30,237,15.12,0.42,InvestorGain dataset,INDIQUBE.NS,1.0
+Brigade Hotel Ventures,2025-07-31,90,5.74,0.0,InvestorGain dataset,BRIGHOTEL.NS,1.0
+Shanti Gold International,2025-08-01,199,117.33,17.09,InvestorGain dataset,SHANTIGOLD.NS,1.0
+Aditya Infotech,2025-08-05,675,140.5,45.19,InvestorGain dataset,CPPLUS.NS,1.0
+Laxmi India Finance,2025-08-05,158,1.3,1.9,InvestorGain dataset,LAXMIINDIA.NS,1.0
+M&B Engineering,2025-08-06,385,38.63,13.25,InvestorGain dataset,MBEL.NS,1.0
+Sri Lotus Developers & Realty,2025-08-06,150,175.61,18.0,InvestorGain dataset,LOTUSDEV.NS,1.0
+Highway Infrastructure,2025-08-12,70,432.71,34.29,InvestorGain dataset,HILINFRA.NS,1.0
+All Time Plastics,2025-08-14,275,10.3,7.27,InvestorGain dataset,ALLTIME.NS,1.0
+JSW Cement,2025-08-14,147,16.71,3.06,InvestorGain dataset,JSWCEMENT.NS,1.0
+BlueStone Jewellery & Lifestyle,2025-08-19,517,4.25,0.39,InvestorGain dataset,BLUESTONE.NS,1.0
+Regaal Resources,2025-08-20,102,190.97,30.39,InvestorGain dataset,REGAAL.NS,1.0
+Gem Aromatics,2025-08-26,325,53.76,10.15,InvestorGain dataset,GEMAROMA.NS,1.0
+Patel Retail,2025-08-26,255,272.43,20.39,InvestorGain dataset,PATELRMART.NS,1.0
+Shreeji Shipping Global,2025-08-26,252,110.41,13.49,InvestorGain dataset,SHREEJISPG.NS,1.0
+Vikram Solar,2025-08-26,332,145.1,11.14,InvestorGain dataset,VIKRAMSOLR.NS,1.0
+Mangal Electrical Industries,2025-08-28,561,11.09,-0.89,InvestorGain dataset,MEIL.NS,1.0
+Anlon Healthcare,2025-09-03,91,1.07,1.1,InvestorGain dataset,AHCL.NS,10.0
+Vikran Engineering,2025-09-03,97,20.51,7.22,InvestorGain dataset,VIKRAN.NS,1.0
+Amanta Healthcare,2025-09-09,126,35.86,7.14,InvestorGain dataset,AMANTA.NS,1.0
+Dev Accelerator,2025-09-17,61,20.3,9.84,InvestorGain dataset,DEVX.NS,1.0
+Shringar House of Mangalsutra,2025-09-17,165,101.41,12.73,InvestorGain dataset,SHRINGARMS.NS,1.0
+Urban Company,2025-09-17,103,147.35,49.51,InvestorGain dataset,URBANCO.NS,1.0
+Euro Pratik Sales,2025-09-23,247,1.1,4.05,InvestorGain dataset,EUROPRATIK.NS,1.0
+VMS TMT,2025-09-24,99,120.8,11.11,InvestorGain dataset,VMSTMT.NS,1.0
+Ivalue Infosolutions,2025-09-25,299,3.18,0.0,InvestorGain dataset,IVALUE.NS,1.0
+GK Energy,2025-09-26,153,193.01,11.76,InvestorGain dataset,GKENERGY.NS,1.0
+Saatvik Green Energy,2025-09-26,465,11.4,2.15,InvestorGain dataset,SAATVIKGL.NS,1.0
+Atlanta Electricals,2025-09-29,754,194.41,15.12,InvestorGain dataset,ATLANTAELE.NS,1.0
+Ganesh Consumer Products,2025-09-29,322,4.02,-2.8,InvestorGain dataset,GANESHCP.NS,1.0
+Anand Rathi Share & Stock Brokers,2025-09-30,414,46.15,7.49,InvestorGain dataset,ARSSBL.NS,1.0
+Jaro Institute of Technology Management & Research,2025-09-30,890,37.19,4.83,InvestorGain dataset,JARO.NS,1.0
+Seshaasai Technologies,2025-09-30,423,189.36,9.46,InvestorGain dataset,STYL.NS,1.0
+Solarworld Energy Solutions,2025-09-30,351,74.24,11.4,InvestorGain dataset,SOLARWORLD.NS,1.0
+BMW Ventures,2025-10-01,99,3.09,0.0,InvestorGain dataset,BMWVENTLTD.NS,1.0
+Jinkushal Industries,2025-10-03,121,35.7,16.53,InvestorGain dataset,JKIPL.NS,1.0
+Trualt Bioenergy,2025-10-03,496,165.16,18.15,InvestorGain dataset,TRUALT.NS,1.0
+Pace Digitek,2025-10-06,219,1.69,5.48,InvestorGain dataset,PACEDIGITK.NS,1.0
+Fabtech Technologies,2025-10-07,191,2.02,0.0,InvestorGain dataset,FABTECH.NS,1.0
+Glottis,2025-10-07,129,1.84,0.0,InvestorGain dataset,GLOTTIS.NS,1.0
+Advance Agrolife,2025-10-08,100,27.31,13.0,InvestorGain dataset,ADVANCE.NS,1.0
+Om Freight Forwarders,2025-10-08,135,3.79,-2.22,InvestorGain dataset,OMFREIGHT.NS,1.0
+WeWork India Management,2025-10-10,648,1.79,0.0,InvestorGain dataset,WEWORK.NS,1.0
+Tata Capital,2025-10-13,326,3.42,0.0,InvestorGain dataset,TATACAP.NS,1.0
+LG Electronics India,2025-10-14,1140,166.51,37.72,InvestorGain dataset,LGEINDIA.NS,1.0
+Canara Robeco Asset Management,2025-10-16,266,25.92,8.27,InvestorGain dataset,CRAMC.NS,1.0
+Rubicon Research,2025-10-16,485,137.04,31.13,InvestorGain dataset,RUBICON.NS,1.0
+Canara HSBC Life Insurance,2025-10-17,106,7.05,2.36,InvestorGain dataset,CANHLIFE.NS,1.0
+Midwest,2025-10-24,1065,146.91,10.8,InvestorGain dataset,MIDWESTLTD.NS,1.0
+Orkla India,2025-11-06,730,117.63,9.04,InvestorGain dataset,ORKLAINDIA.NS,1.0
+Studds Accessories,2025-11-07,585,159.99,7.69,InvestorGain dataset,STUDDS.NS,1.0
+Lenskart Solutions,2025-11-10,402,40.35,2.49,InvestorGain dataset,LENSKART.NS,1.0
+Billionbrains Garage Ventures (Groww),2025-11-12,100,22.02,5.0,InvestorGain dataset,GROWW.NS,1.0
+Pine Labs,2025-11-14,221,3.97,2.49,InvestorGain dataset,PINELABS.NS,1.0
+Emmvee Photovoltaic Power,2025-11-18,217,1.33,0.0,InvestorGain dataset,EMMVEE.NS,1.0
+PhysicsWallah,2025-11-18,109,2.86,12.84,InvestorGain dataset,PWL.NS,1.0
+Tenneco Clean Air India,2025-11-19,397,174.78,25.94,InvestorGain dataset,TENNIND.NS,1.0
+Fujiyama Power Systems,2025-11-20,228,5.24,0.22,InvestorGain dataset,UTLSOLAR.NS,1.0
+Capillary Technologies India,2025-11-21,577,57.27,9.19,InvestorGain dataset,CAPILLARY.NS,1.0
+Excelsoft Technologies,2025-11-26,120,50.06,5.83,InvestorGain dataset,EXCELSOFT.NS,1.0
+Sudeep Pharma,2025-11-28,593,213.08,20.4,InvestorGain dataset,SUDEEPPHRM.NS,1.0
+Aequs,2025-12-10,124,122.86,25.0,InvestorGain dataset,AEQUS.NS,1.0
+Meesho,2025-12-10,111,123.34,32.43,InvestorGain dataset,MEESHO.NS,1.0
+Vidya Wires,2025-12-10,52,5.45,6.73,InvestorGain dataset,VIDYAWIRES.NS,1.0
+Corona Remedies,2025-12-15,1062,293.44,32.25,InvestorGain dataset,CORONA.NS,1.0
+Wakefit Innovations,2025-12-15,195,3.04,2.05,InvestorGain dataset,WAKEFIT.NS,1.0
+Nephrocare Health Services,2025-12-17,460,26.79,8.04,InvestorGain dataset,NEPHROPLUS.NS,1.0
+Park Medi World,2025-12-17,162,12.07,3.09,InvestorGain dataset,PARKHOSPS.NS,1.0
+ICICI Prudential Asset Management,2025-12-19,2165,123.87,24.02,InvestorGain dataset,ICICIAMC.NS,1.0
+KSH International,2025-12-23,384,1.46,-0.52,InvestorGain dataset,KSHINTL.NS,1.0
+Gujarat Kidney & Super Speciality,2025-12-30,114,1.06,1.32,InvestorGain dataset,GKSL.NS,1.0
+Bharat Coking Coal,2026-01-19,23,310.81,58.7,InvestorGain dataset,BHARATCOAL.NS,1.0
+Amagi Media Labs,2026-01-21,361,33.13,-0.28,InvestorGain dataset,AMAGI.NS,1.0
+Shadowfax Technologies,2026-01-28,124,4.0,-2.82,InvestorGain dataset,SHADOWFAX.NS,1.0
+Aye Finance,2026-02-16,129,1.59,-2.33,InvestorGain dataset,AYE.NS,1.0
+Fractal Analytics,2026-02-16,900,4.39,-3.11,InvestorGain dataset,FRACTAL.NS,1.0
+Gaudium IVF & Women Health,2026-02-27,79,1.62,0.0,InvestorGain dataset,GAUDIUMIVF.NS,1.0
+Clean Max Enviro Energy Solutions,2026-03-02,1053,3.02,-3.32,InvestorGain dataset,CLEANMAX.NS,1.0
+Shree Ram Twistex,2026-03-02,104,3.94,-26.92,InvestorGain dataset,SRTL.NS,1.0
+PNGS Reva Diamond Jewellery,2026-03-04,386,1.09,-5.18,InvestorGain dataset,PNGSREVA.NS,1.0
+Omnitech Engineering,2026-03-05,227,3.0,0.0,InvestorGain dataset,OMNI.NS,1.0
+SEDEMAC Mechatronics,2026-03-11,1352,8.46,0.0,InvestorGain dataset,SEDEMAC.NS,1.0
+Rajputana Stainless,2026-03-19,122,2.51,2.46,InvestorGain dataset,RSL.NS,1.0
+Innovision,2026-03-23,519,14.3,-17.73,InvestorGain dataset,INNOVISION.NS,1.0
+GSP Crop Science,2026-03-24,320,2.66,0.62,InvestorGain dataset,GSPCROP.NS,1.0
+Central Mine Planning & Design Institute,2026-03-30,172,3.48,2.91,InvestorGain dataset,CMPDI.NS,1.0
+Powerica,2026-04-02,395,4.74,2.53,InvestorGain dataset,POWERICA.NS,1.0
+Om Power Transmission,2026-04-17,175,3.65,1.14,InvestorGain dataset,OMPOWER.NS,1.0
+OnEMI Technology Solutions,2026-05-08,171,25.97,15.79,InvestorGain dataset,KISSHT.NS,1.0
+CMR Green Technologies,2026-06-10,192,270.46,34.9,InvestorGain dataset,CMRGREEN.NS,1.0
+Hexagon Nutrition,2026-06-12,45,19.77,6.11,InvestorGain dataset,HEXAGON.NS,1.0
+Turtlemint Fintech Solutions,2026-06-29,152,1.63,-3.29,InvestorGain dataset,TURTLEMINT.NS,1.0
+Advit Jewels,2026-07-01,138,174.98,35.87,InvestorGain dataset,RAMBHAJO.NS,1.0
+Waterways Leisure Tourism,2026-07-01,808,0.72,-6.31,InvestorGain dataset,CORDELIA.NS,10.0
+CSM Technologies,2026-07-02,113,1.02,0.0,InvestorGain dataset,CSM.NS,1.0
+Aastha Spintex,2026-07-06,136,3.59,3.68,InvestorGain dataset,AASTHA.NS,2.0
+Knack Packaging,2026-07-08,170,160.03,5.0,InvestorGain dataset,KNACK.NS,1.0
+Kusumgar,2026-07-15,419,299.09,38.42,InvestorGain dataset,KUSUMGAR.NS,1.0
+Laser Power & Infra,2026-07-16,214,97.25,18.69,InvestorGain dataset,LASERPOWER.NS,1.0
+Alpine Texworld,2026-07-21,105,1.09,0.95,InvestorGain dataset,ALPINETEX.NS,1.0
+SBI Funds Management,2026-07-21,574,140.11,16.64,InvestorGain dataset,SBIFUNDS.NS,1.0
+Caliber Mining & Logistics,2026-07-24,424,253.88,15.09,InvestorGain dataset,CMLL.NS,1.0
+Indo-MIM,2026-07-30,485,204.34,38.56,InvestorGain dataset,INDOMIM.NS,1.0
+Lohia Corp,2026-07-30,425,9.11,4.0,InvestorGain dataset,LCL.NS,1.0
+Xtranet Technologies,2026-07-30,127,7.13,11.42,InvestorGain dataset,XTRANET.NS,1.0
+Manipal Health Enterprises,2026-08-05,590,8.54,0.51,InvestorGain dataset,MANIPALHOS.NS,1.0
+Juniper Green Energy,2026-08-06,225,26.22,10.0,InvestorGain dataset,JNPR.NS,1.0
+MV Electrosystems,2026-08-06,425,96.12,24.94,InvestorGain dataset,MVELECTRO.NS,1.0
+Ardee Industries,2026-08-12,53,202.26,32.08,InvestorGain dataset,ARDEE.NS,1.0
+LEAP India,2026-08-14,159,17.73,8.18,InvestorGain dataset,LEAPIND.NS,1.0
+Technocraft Ventures,2026-08-14,212,42.26,19.81,InvestorGain dataset,TECHNOCRAF.NS,1.0
+Dhoot Transmission,2026-08-17,871,209.02,30.08,InvestorGain dataset,DHOOTTRANS.NS,1.0
+Molbio Diagnostics,2026-08-17,807,186.39,14.87,InvestorGain dataset,MOLBIO.NS,1.0
+Milky Mist Dairy Food,2026-08-18,140,164.03,14.07,InvestorGain dataset,MILKYMIST.NS,1.0
+Behari Lal Engineering,2026-08-19,285,159.1,46.67,InvestorGain dataset,BLEL.NS,1.0
+Shiprocket,2026-08-19,97,125.2,37.11,InvestorGain dataset,SHIPROCKET.NS,1.0
+Horizon Industrial Parks,2026-08-24,60,1.94,2.5,InvestorGain dataset,HORIZONIND.NS,1.0
+Lalithaa Jewellery Mart,2026-08-24,201,153.8,37.31,InvestorGain dataset,LALITHAA.NS,1.0
+Shankesh Jewellers,2026-08-25,93,1.32,2.96,InvestorGain dataset,SHANKESH.NS,1.0
+Sunshine Pictures,2026-08-25,360,123.52,13.89,InvestorGain dataset,SUNSHINE.NS,1.0
+Gaja Alternative Asset Management,2026-08-26,160,45.87,11.56,InvestorGain dataset,GAJA.NS,1.0
+Tempsens Instruments (India),2026-08-28,300,302.88,110.0,InvestorGain dataset,TEMPSENS.NS,1.0
+Augmont Enterprises,2026-08-31,788,238.46,36.8,InvestorGain dataset,AUGMONT.NS,1.0
+Hy-Tech Engineers,2026-09-01,53,249.71,73.6,ipoguru/ipostation/upstox,HTEL.NS,1.0
+Skyways Air Services,2026-09-01,138,139.69,23.19,InvestorGain dataset,SKYWAYS.NS,1.0
+Symbiotec Pharmalab,2026-09-01,988,181.2,18.72,InvestorGain dataset,SYMBIOTEC.NS,1.0
+Annu Projects,2026-09-02,99,1.72,-7.07,InvestorGain dataset,ANNU.NS,1.0
+Lumino Industries,2026-09-03,82,232.79,48.17,InvestorGain dataset,LUMINO.NS,1.0
+ESDS Software Solution,2026-09-04,429,274.97,57.58,InvestorGain dataset,ESDS.NS,1.0
+Priority Jewels,2026-09-04,200,39.87,14.0,InvestorGain dataset,PRIORITY.NS,1.0
+Purple Style Labs,2026-09-07,575,1.5,-1.74,InvestorGain dataset,PERNIASPOP.NS,1.0
+Deepa Jewellers,2026-09-08,177,36.73,14.12,InvestorGain dataset,DEEPA.NS,1.0
+Rays of Belief,2026-09-08,239,9.06,6.28,InvestorGain dataset,MOMSBELIEF.NS,1.0
+Pranav Constructions,2026-09-15,124,268.54,41.94,InvestorGain dataset,PRANAV.NS,1.0
+Glass Wall Systems (India),2026-09-16,182,167.93,22.53,InvestorGain dataset,GLASSWALL.NS,1.0
+Kanohar Electricals,2026-09-16,632,215.37,30.38,InvestorGain dataset,KANOHAR.NS,1.0
+Prasol Chemicals,2026-09-16,676,7.59,-1.92,InvestorGain dataset,PRASOLCHEM.NS,1.0
+Asset Reconstruction Co.(India),2026-09-17,139,52.65,8.63,InvestorGain dataset,ARCIL.NS,1.0
+Karamtara Engineering,2026-09-17,254,168.19,18.9,InvestorGain dataset,KARAMTARA.NS,1.0
+LCC Projects,2026-09-17,146,78.73,24.66,InvestorGain dataset,LCCPROJECT.NS,1.0
+Manipal Payment & Identity Solutions,2026-09-17,339,1.26,-1.77,InvestorGain dataset,MPIMANIPAL.NS,1.0
+Rentomojo,2026-09-17,404,177.29,21.29,InvestorGain dataset,RENTOMOJO.NS,1.0
+Steamhouse India,2026-09-17,81,46.19,16.67,InvestorGain dataset,STEAMHOUSE.NS,1.0
+Veegaland Developers,2026-09-18,140,19.13,6.07,InvestorGain dataset,VEEGALAND.NS,1.0
+Manika Plastech,2026-09-21,43,11.22,2.33,InvestorGain dataset,MANIKA.NS,1.0
+Hero Motors,2026-09-23,84,1.59,-3.57,InvestorGain dataset,HEROMOTORS.NS,1.0
+Jindal Supreme (India),2026-09-23,93,126.41,31.18,InvestorGain dataset,JSIPL.NS,1.0
+SS Retail,2026-09-23,424,214.22,37.74,InvestorGain dataset,SSRETAIL.NS,1.0
+Sonaselection India,2026-09-24,99,1.16,0.0,InvestorGain dataset,SONA.NS,1.0
