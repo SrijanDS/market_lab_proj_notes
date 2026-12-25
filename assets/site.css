@@ -120,3 +120,29 @@ a.card:hover .button { filter: brightness(0.9); }
   .page th, .page td { padding: 7px 5px; }
   .page td:not(:first-child), .page th:not(:first-child) { white-space: nowrap; }
 }
+
+/* Timeline (How the agent works) */
+.page .timeline { list-style: none; padding: 0; margin: 18px 0; border-left: 2px solid var(--accent); }
+.page .timeline li { position: relative; padding: 0 0 16px 18px; }
+.page .timeline li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+.page .timeline .t { display: block; font-size: 13px; font-weight: 700; color: var(--accent); }
+.page .timeline .d { display: block; }
+
+/* Rule checker */
+.search-label { display: block; font-weight: 600; margin: 20px 0 6px; }
+.search { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); }
+.search:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+.hint { font-size: 14px; color: var(--muted); }
+.checks { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 12px; }
+.check { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.check-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.check-name { font-weight: 700; }
+.badge { font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.badge.pass { background: var(--accent-soft); color: var(--accent); }
+.badge.fail { background: var(--soon); color: var(--muted); }
+.check-meta, .check-src { font-size: 13px; color: var(--muted); margin: 4px 0; }
+.check-facts { list-style: none; padding: 0; margin: 8px 0; font-size: 15px; }
+.check-facts li::before { display: inline-block; width: 1.3em; font-weight: 700; }
+.check-facts li.ok::before { content: "✓"; color: var(--accent); }
+.check-facts li.no::before { content: "✗"; color: var(--muted); }
+.check-band { font-size: 15px; margin: 6px 0; }
