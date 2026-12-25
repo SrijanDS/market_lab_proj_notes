@@ -1,0 +1,74 @@
+---
+layout: default
+title: Rule checker
+---
+<h1>Rule checker</h1>
+<p>Look up any of the 445 past IPOs in this study and see whether it passed the rule, and how IPOs in the same GMP band did. It only covers IPOs that listed at least 3 months ago. It can't check a current or upcoming IPO, on purpose.</p>
+
+<label class="search-label" for="q">Search a past IPO</label>
+<input id="q" class="search" type="search" placeholder="Type a name, e.g. Zomato" autocomplete="off">
+<p id="count" class="hint">Loading the IPO list…</p>
+<ul id="results" class="checks"></ul>
+
+<p class="hint">The rule: final GMP at least 15% of the upper price band, and QIB subscription (ex-anchor) at least 10x. Band numbers are listing-day opens against the issue price, from the <a href="results">results</a>.</p>
+<p class="hint">Want to ask Claude instead? The same check is written up as a <a href="https://github.com/SrijanDS/market_lab_proj_notes/blob/main/ipo-listing-gains/skill/SKILL.md">skill file</a> you can add to Claude. It covers the same past IPOs and nothing newer.</p>
+
+<script>
+(function () {
+  // Results by GMP band, from results.md (IPOs listed Jan 2018 to 24 Sep 2026).
+  var BANDS = [
+    { lo: -1e9, hi: 0.001, label: "GMP 0 or below", n: 74, prof: "27%", med: "−3.2%" },
+    { lo: 0.001, hi: 10, label: "GMP 0–10%", n: 128, prof: "60%", med: "+2.8%" },
+    { lo: 10, hi: 15, label: "GMP 10–15%", n: 47, prof: "85%", med: "+11.8%" },
+    { lo: 15, hi: 25, label: "GMP 15–25%", n: 48, prof: "88%", med: "+16.8%" },
+    { lo: 25, hi: 50, label: "GMP 25–50%", n: 91, prof: "100%", med: "+34.1%" },
+    { lo: 50, hi: 1e9, label: "GMP 50% and up", n: 57, prof: "100%", med: "+77.2%" }
+  ];
+  var MIN_AGE_DAYS = 90;
+  var input = document.getElementById("q"), list = document.getElementById("results"), count = document.getElementById("count");
+  var rows = [];
+
+  function band(gmp) { for (var i = 0; i < BANDS.length; i++) if (gmp >= BANDS[i].lo && gmp < BANDS[i].hi) return BANDS[i]; }
+  function fmtDate(s) { var d = new Date(s + "T00:00:00"); return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }); }
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  function render() {
+    var q = input.value.trim().toLowerCase();
+    list.innerHTML = "";
+    if (q.length < 2) { count.textContent = rows.length + " past IPOs. Type at least two letters."; return; }
+    var hits = rows.filter(function (r) { return r.name.toLowerCase().indexOf(q) !== -1; }).slice(0, 20);
+    count.textContent = hits.length ? (hits.length === 20 ? "Showing the first 20 matches." : hits.length + " match" + (hits.length > 1 ? "es" : "") + ".")
+                                    : "No past IPO with that name in this study. Current and upcoming IPOs aren't covered.";
+    hits.forEach(function (r) {
+      var gmpOk = r.gmp >= 15, qibOk = r.qib >= 10, pass = gmpOk && qibOk, b = band(r.gmp);
+      var li = el("li", "check");
+      var head = el("div", "check-head");
+      head.appendChild(el("span", "check-name", r.name));
+      head.appendChild(el("span", "badge " + (pass ? "pass" : "fail"), pass ? "Passed" : "Didn't pass"));
+      li.appendChild(head);
+      li.appendChild(el("p", "check-meta", "Listed " + fmtDate(r.listed) + " · issue price ₹" + r.issue));
+      var facts = el("ul", "check-facts");
+      facts.appendChild(el("li", gmpOk ? "ok" : "no", "Final GMP " + r.gmp.toFixed(1) + "% " + (gmpOk ? "(15% or more)" : "(under 15%)")));
+      facts.appendChild(el("li", qibOk ? "ok" : "no", "QIB " + r.qib.toFixed(1) + "x " + (qibOk ? "(10x or more)" : "(under 10x)")));
+      li.appendChild(facts);
+      if (b) li.appendChild(el("p", "check-band", "In the " + b.label + " band, " + b.prof + " of " + b.n + " IPOs opened above their issue price, with a median of " + b.med + "."));
+      li.appendChild(el("p", "check-src", "GMP source: " + r.src));
+      list.appendChild(li);
+    });
+  }
+
+  fetch("data/ipos.csv").then(function (res) { return res.text(); }).then(function (text) {
+    var lines = text.trim().split(/\r?\n/), head = lines.shift().split(",");
+    var idx = function (k) { return head.indexOf(k); };
+    var cutoff = Date.now() - MIN_AGE_DAYS * 864e5;
+    rows = lines.map(function (line) {
+      var c = line.split(",");
+      return { name: c[idx("name")], listed: c[idx("listed")], issue: c[idx("issue_price")],
+               qib: parseFloat(c[idx("qib_ex_anchor")]), gmp: parseFloat(c[idx("final_gmp_pct")]), src: c[idx("gmp_source")] };
+    }).filter(function (r) { return !isNaN(r.gmp) && !isNaN(r.qib) && new Date(r.listed).getTime() <= cutoff; });
+    render();
+  }).catch(function () { count.textContent = "Couldn't load the IPO list. Try reloading the page."; });
+
+  input.addEventListener("input", render);
+})();
+</script>
