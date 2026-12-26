@@ -8,7 +8,7 @@
 1. the grey market premium (GMP) is at least 15% of the upper price band, and
 2. QIB subscription, leaving out the anchor portion, is at least 10x.
 
-I measure each IPO by its listing-day open price against its issue price.
+I measure each IPO by its listing-day open price against its issue price. The backtest uses each IPO's final GMP before listing, which can differ from the closing-day figure; [Method](method) explains why.
 
 ## The parts
 

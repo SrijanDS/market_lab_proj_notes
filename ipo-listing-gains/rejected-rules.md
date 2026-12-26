@@ -37,12 +37,12 @@ An 11% typical gain is real, but GMP is a noisy, unofficial number. A figure of 
 
 ## 3. Strong QIB demand but low GMP
 
-This one looked worth testing. When institutions bid heavily (QIB 8x or more) but the grey market is quiet (GMP 10% or less), does the stock rise anyway, either at listing or over the first month?
+This one looked worth testing. When institutions bid heavily (QIB 8x or more) but the grey market is quiet (GMP under 10%), does the stock rise anyway, either at listing or over the first month?
 
 | Group | IPOs | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|
-| QIB ≥8x, GMP ≤10%: listing open | 91 | 58% | +2.8% | +2.8% | −15.3% |
-| QIB <8x, GMP ≤10%: listing open | 113 | 40% | −2.4% | 0.0% | −39.6% |
+| QIB ≥8x, GMP under 10%: listing open | 90 | 58% | +2.7% | +2.5% | −15.3% |
+| QIB <8x, GMP under 10%: listing open | 112 | 40% | −2.4% | 0.0% | −39.6% |
 
 Strong QIB demand does help. It lifts the chance of a positive open from 40% to 58%. But the typical gain is under 3%, and the worst case is a 15% loss.
 
@@ -50,15 +50,17 @@ Holding for a month doesn't fix this. These one-month numbers only use IPOs list
 
 | Group | IPOs | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|
-| QIB ≥8x, GMP ≤10%: issue price to 1 month | 87 | 64% | +6.5% | +3.4% | −36.3% |
-| QIB ≥8x, GMP ≤10%: listing open to 1 month | 87 | 54% | +3.6% | +1.5% | −34.8% |
-| QIB <8x, GMP ≤10%: issue price to 1 month | 106 | 41% | +0.3% | −3.0% | −55.7% |
+| QIB ≥8x, GMP under 10%: issue price to 1 month | 86 | 64% | +6.4% | +3.0% | −36.3% |
+| QIB ≥8x, GMP under 10%: listing open to 1 month | 86 | 53% | +3.6% | +1.5% | −34.8% |
+| QIB <8x, GMP under 10%: issue price to 1 month | 105 | 40% | −0.2% | −3.1% | −55.7% |
 
-Buying at the listing open and holding for a month was positive only 54% of the time. QIB works more like a floor than a signal: it makes a bad outcome less likely, but it doesn't make a good one likely. I dropped it.
+Buying at the listing open and holding for a month was positive only 53% of the time. QIB works more like a floor than a signal: it makes a bad outcome less likely, but it doesn't make a good one likely. I dropped it.
 
 ## 4. Holding the picks instead of selling at the open
 
 The rule sells at the listing-day open. Would holding the picks for a month have done better?
+
+Like the one-month numbers above, this only uses IPOs listed up to 24 August 2026. That's why there are 176 picks here, not the 192 on the [results](results) page, and why the worst case at the open is −5% rather than −10.1%.
 
 | Approach | Picks | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|

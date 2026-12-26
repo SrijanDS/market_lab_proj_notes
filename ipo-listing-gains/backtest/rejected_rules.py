@@ -55,21 +55,21 @@ def main():
     ]))
 
     print(f"\n## 3. Strong QIB but low GMP (one-month numbers: IPOs listed up to {cutoff_1m.date()})\n")
-    hi = df[(qib >= 8) & (gmp <= 10)]
-    lo = df[(qib < 8) & (gmp <= 10)]
+    hi = df[(qib >= 8) & (gmp < 10)]
+    lo = df[(qib < 8) & (gmp < 10)]
     print(table([
-        ("QIB ≥8x, GMP ≤10%: listing open", summarise(hi)),
-        ("QIB <8x, GMP ≤10%: listing open", summarise(lo)),
+        ("QIB ≥8x, GMP under 10%: listing open", summarise(hi)),
+        ("QIB <8x, GMP under 10%: listing open", summarise(lo)),
     ]))
     m = df[df["listed"] <= cutoff_1m].copy()
     m["hold"] = hold_from_open(m)
-    mhi = m[(m["qib_ex_anchor"] >= 8) & (m["final_gmp_pct"] <= 10)]
-    mlo = m[(m["qib_ex_anchor"] < 8) & (m["final_gmp_pct"] <= 10)]
+    mhi = m[(m["qib_ex_anchor"] >= 8) & (m["final_gmp_pct"] < 10)]
+    mlo = m[(m["qib_ex_anchor"] < 8) & (m["final_gmp_pct"] < 10)]
     print()
     print(table([
-        ("QIB ≥8x, GMP ≤10%: issue price to 1 month", summarise(mhi, "close_1m_pct")),
-        ("QIB ≥8x, GMP ≤10%: listing open to 1 month", summarise(mhi, "hold")),
-        ("QIB <8x, GMP ≤10%: issue price to 1 month", summarise(mlo, "close_1m_pct")),
+        ("QIB ≥8x, GMP under 10%: issue price to 1 month", summarise(mhi, "close_1m_pct")),
+        ("QIB ≥8x, GMP under 10%: listing open to 1 month", summarise(mhi, "hold")),
+        ("QIB <8x, GMP under 10%: issue price to 1 month", summarise(mlo, "close_1m_pct")),
     ]))
 
     print(f"\n## 4. Holding the rule's picks for a month (IPOs listed up to {cutoff_1m.date()})\n")

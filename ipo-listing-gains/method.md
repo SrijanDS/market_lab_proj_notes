@@ -44,4 +44,4 @@ Otherwise it **fails**. The outcome measured is the **listing-day open price ver
 - **Allotment isn't modelled:** popular IPOs are heavily oversubscribed, so most retail applicants get no shares. Results are per allotted lot, not per application.
 - **Costs aren't modelled:** brokerage, taxes and the cost of locking up money during bidding are ignored.
 - **QIB gaps:** for a few IPOs, QIB was looked up by hand; elsewhere it was inferred from total subscription.
-- **Cut-off:** results only include IPOs that listed at least 3 months before publication.
+- **Cut-off:** results cover IPOs listed from January 2018 to 24 September 2026, at least 3 months before publication.

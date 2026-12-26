@@ -18,7 +18,7 @@ The focus is the **method**: how a rule is defined, how it is backtested, where 
 
 | Project | What it is | Status |
 |---|---|---|
-| [IPO listing gains](ipo-listing-gains/) | A two-filter rule (grey market premium and QIB subscription) for Indian mainboard IPOs, tested on listing-day outcomes since 2021 | First write-up in progress |
+| [IPO listing gains](ipo-listing-gains/) | A two-filter rule (grey market premium and QIB subscription) tested on 445 Indian mainboard IPOs, 2018 to Sep 2026 | Complete, 6 parts |
 | Quant portfolio notes | Factor-style portfolio rules, tested on historical data | Planned |
 | SME IPO notes | How SME IPOs differ from mainboard, tested on historical data | Planned |
 
@@ -28,9 +28,11 @@ The focus is the **method**: how a rule is defined, how it is backtested, where 
 README.md            this page
 DISCLAIMER.md        full disclaimer (applies to everything here)
 ROADMAP.md           what gets published, and when
-ipo-listing-gains/   method, backtest code and write-ups for the IPO project
-notes/               dated build-log notes
-docs/                longer explainers
+ipo-listing-gains/   the IPO study: write-ups, rule checker page
+  data/              the public IPO list (445 IPOs)
+  backtest/          code to rebuild the results
+  skill/             a past-data-only skill file for Claude
+notes/               weekly write-ups (starting soon)
 ```
 
 ## Data

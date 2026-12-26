@@ -33,7 +33,7 @@ The rule held up in every year, though some years had only a handful of picks.
 | 2025 | 31 | 97% | +26.7% | +26.6% | 0.0% |
 | 2026 (to Sep) | 32 | 94% | +33.0% | +32.5% | −10.1% |
 
-2025 and 2026 are noticeably weaker than 2020 to 2024. The picks still made money, but the typical gain fell to about a quarter or a third of the issue price.
+2025 was the weakest year, with a median gain of about 27%. 2026 so far sits below 2020, 2021, 2023 and 2024, at about 33%.
 
 ## By GMP band
 
