@@ -21,11 +21,11 @@ Most of the design comes from one fact: QIB bids pile up late. An IPO can show 1
 <ol class="timeline">
   <li><span class="t">11:50 AM</span><span class="d"><b>First check.</b> Find mainboard IPOs closing today and confirm the date in two sources. Work out GMP as a percentage of the upper price band. If GMP is under 15%, the rule fails and the check is done. If GMP passes but QIB is still low, mark it <i>pending</i> instead of failing it.</span></li>
   <li><span class="t">2:00 PM</span><span class="d"><b>QIB re-check.</b> Only for IPOs still pending. Fetch fresh QIB numbers and re-confirm GMP.</span></li>
-  <li><span class="t">2:45 PM</span><span class="d"><b>Payment reminder.</b> A bid only counts once the UPI payment request is approved, and the cut-off is 5 PM. This job sends a short checklist so the payment step isn't forgotten.</span></li>
+  <li><span class="t">2:45 PM</span><span class="d"><b>Payment reminder.</b> For anyone acting on a result, a bid only counts once the UPI payment request is approved before the 5 PM cut-off. This job sends a short checklist so that step isn't forgotten.</span></li>
   <li><span class="t">Listing day, 10:00 AM</span><span class="d"><b>Listing check.</b> For IPOs that passed, a reminder that the rule sells at the listing-day open.</span></li>
 </ol>
 
-Twice a week, the look-ahead job checks at the next eight days of closing dates, so nothing arrives as a surprise.
+Twice a week, the look-ahead job checks the next eight days of closing dates, so nothing arrives as a surprise.
 
 Every job stays silent when it has nothing to say. On most weekdays no mainboard IPO closes, and a daily "nothing today" message would teach me to ignore the alerts.
 
@@ -55,4 +55,4 @@ The rule hasn't changed much. The plumbing around it changed a lot, almost alway
 - **Expect the sources to change.** Budget for a site going down, moving its tables or no longer publishing a number at all.
 - **Keep the human in the loop for money.** The agent checks and reminds. A person bids and sells.
 
-The rule itself, and how it did on old data, is in [Method](method) and [Results](results).
+The rule itself, and how it did on old data, is in [Method](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/method) and [Results](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results).

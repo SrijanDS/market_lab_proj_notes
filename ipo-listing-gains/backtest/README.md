@@ -6,7 +6,7 @@ There are two steps.
 
 **1. Fetch the prices.** `fetch_prices.py` goes through the IPO list and asks Yahoo Finance for each stock's first few weeks of trading. It saves the results to `out/prices.csv` on your machine. I don't commit price data to this repo, because Yahoo's terms don't allow it to be shared again.
 
-**2. Run the rule.** `backtest.py` joins the IPO list with those prices, checks which IPOs pass the rule and prints the tables you'll see in the [results](../results): overall, by year, by GMP band, and every pick that lost money.
+**2. Run the rule.** `backtest.py` joins the IPO list with those prices, checks which IPOs pass the rule and prints the tables you'll see in the [results](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results): overall, by year, by GMP band, and every pick that lost money.
 
 ## Running it
 

@@ -32,7 +32,7 @@ ipo-listing-gains/   the IPO study: write-ups, rule checker page
   data/              the public IPO list (445 IPOs)
   backtest/          code to rebuild the results
   skill/             a past-data-only skill file for Claude
-notes/               weekly write-ups (starting soon)
+notes/               weekly write-ups (planned)
 ```
 
 ## Data

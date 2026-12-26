@@ -6,7 +6,7 @@ Inputs:
 
 Usage:
     python backtest.py
-    python backtest.py --gmp 15 --qib 10 --cutoff 2026-09-21
+    python backtest.py --gmp 15 --qib 10 --cutoff 2026-09-24
 """
 
 import argparse

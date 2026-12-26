@@ -1,6 +1,6 @@
 # Rejected rules: what I tested and dropped
 
-Before settling on the rule, I tried a few versions of it. None of them beat the simple version, and one looked tempting but turned out to be close to a coin flip. All the numbers use the same 445 IPOs as the [results](results), listed up to 24 September 2026.
+Before settling on the rule, I tried a few versions of it. None of them beat the simple version, and one looked tempting but turned out to be close to a coin flip. All the numbers use the same 445 IPOs as the [results](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results), listed up to 24 September 2026. The one-month numbers stop at IPOs listed by 24 August 2026.
 
 ## 1. A stricter QIB test (20x instead of 10x)
 
@@ -60,7 +60,7 @@ Buying at the listing open and holding for a month was positive only 53% of the 
 
 The rule sells at the listing-day open. Would holding the picks for a month have done better?
 
-Like the one-month numbers above, this only uses IPOs listed up to 24 August 2026. That's why there are 176 picks here, not the 192 on the [results](results) page, and why the worst case at the open is −5% rather than −10.1%.
+Like the one-month numbers above, this only uses IPOs listed up to 24 August 2026. That's why there are 176 picks here, not the 192 on the [results](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results) page, and why the worst case at the open is −5% rather than −10.1%.
 
 | Approach | Picks | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|

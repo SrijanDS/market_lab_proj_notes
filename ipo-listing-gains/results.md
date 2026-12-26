@@ -13,7 +13,7 @@ Each number below is the move from the issue price to the listing-day open, as i
 | Passes the rule | 192 | 97% | +44.6% | +35.7% | −10.1% |
 | Fails the rule | 253 | 56% | +2.5% | +1.7% | −39.6% |
 
-GMP does nearly all the work. Adding the QIB test changes the picture by four IPOs out of 196. The [rejected rules](rejected-rules) page looks at those four.
+GMP does nearly all the work. Adding the QIB test changes the picture by four IPOs out of 196. The [rejected rules](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/rejected-rules) page looks at those four.
 
 ## By year
 
@@ -33,7 +33,7 @@ The rule held up in every year, though some years had only a handful of picks.
 | 2025 | 31 | 97% | +26.7% | +26.6% | 0.0% |
 | 2026 (to Sep) | 32 | 94% | +33.0% | +32.5% | −10.1% |
 
-2025 was the weakest year, with a median gain of about 27%. 2026 so far sits below 2020, 2021, 2023 and 2024, at about 33%.
+Among the years with at least ten picks, 2025 was the weakest, with a median gain of about 27%. 2026 so far is about 33%, level with 2022 and below most other years.
 
 ## By GMP band
 
@@ -78,7 +78,7 @@ Five of the six had GMP under 20%. A big QIB number didn't protect any of them.
 
 - **IPO list:** 445 mainboard IPOs in [data/ipos.csv](https://github.com/SrijanDS/market_lab_proj_notes/blob/main/ipo-listing-gains/data/ipos.csv), with each one's issue price, QIB subscription, final GMP and where the GMP came from. Most GMP figures from 2020 onward come from a public InvestorGain dataset, and the older ones from ipoguru, ipostation and upstox pages.
 - **Left out:** IPOs with no GMP on record, five early IPOs whose GMP was only noted as "very high", and IPOs with no usable price history on Yahoo Finance. InvITs, REITs and SME IPOs aren't included.
-- **Prices:** listing-day opens come from Yahoo Finance, adjusted back to rupees for later splits and bonuses. They aren't stored in this repo. The [backtest code](backtest/) fetches them for you.
+- **Prices:** listing-day opens come from Yahoo Finance, adjusted back to rupees for later splits and bonuses. They aren't stored in this repo. The [backtest code](https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/backtest/) fetches them for you.
 
 To get these tables yourself:
 
