@@ -19,6 +19,8 @@ GMP does nearly all the work. Adding the QIB test changes the picture by four IP
 
 The rule held up in every year, though some years had only a handful of picks.
 
+<figure class="board figure"><p class="board-title">Median listing-day open of the rule's picks, by year</p><div class="viz" data-chart='{"title":"Median listing-day open of picks by year","rows":[{"label":"2018 (3)","value":36.8,"tip":"3 picks, all opened higher"},{"label":"2019 (3)","value":24.3,"tip":"3 picks, all opened higher"},{"label":"2020 (6)","value":80.5,"tip":"6 picks, all opened higher"},{"label":"2021 (29)","value":51.5,"tip":"29 picks, 97% opened higher"},{"label":"2022 (7)","value":32.5,"tip":"7 picks, all opened higher"},{"label":"2023 (29)","value":40.7,"tip":"29 picks, all opened higher"},{"label":"2024 (52)","value":36.7,"tip":"52 picks, 96% opened higher"},{"label":"2025 (31)","value":26.6,"tip":"31 picks, 97% opened higher"},{"label":"2026 (32)","value":32.5,"tip":"32 picks to 24 Sep, 94% opened higher"}]}'></div><figcaption class="board-note">Number of picks in brackets. The table below has the full figures.</figcaption></figure>
+
 | Year | Picks | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|
 | 2018 | 3 | 100% | +36.2% | +36.8% | +2.7% |
@@ -36,6 +38,8 @@ The rule held up in every year, though some years had only a handful of picks.
 ## By GMP band
 
 This is the clearest view of what GMP tells you. Every band up is better than the one below it.
+
+<figure class="board figure"><p class="board-title">Median listing-day open, by final GMP</p><div class="viz" data-chart='{"title":"Median listing-day open by GMP band","rule":{"before":3,"label":"The rule starts here: GMP 15% or more"},"rows":[{"label":"0 or below","value":-3.2,"tip":"74 IPOs, 27% opened above issue price"},{"label":"0–10%","value":2.8,"tip":"128 IPOs, 60% opened above issue price"},{"label":"10–15%","value":11.8,"tip":"47 IPOs, 85% opened above issue price"},{"label":"15–25%","value":16.8,"tip":"48 IPOs, 88% opened above issue price"},{"label":"25–50%","value":34.1,"tip":"91 IPOs, all opened above issue price"},{"label":"50% and up","value":77.2,"tip":"57 IPOs, all opened above issue price"}]}'></div><figcaption class="board-note">All 445 IPOs, whether or not they passed the QIB test.</figcaption></figure>
 
 | Final GMP | IPOs | Profitable | Average | Median | Worst |
 |:--|--:|:--|:--|:--|:--|

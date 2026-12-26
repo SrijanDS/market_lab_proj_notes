@@ -1,11 +1,13 @@
 title: Market Lab Notes
 description: Simple rule-based tools for Indian markets, tested on old data. A learning project, not investment advice.
+url: https://srijands.github.io
 baseurl: /market_lab_proj_notes
 plugins:
   - jekyll-optional-front-matter
   - jekyll-readme-index
   - jekyll-relative-links
   - jekyll-titles-from-headings
+  - jekyll-sitemap
 defaults:
   - scope:
       path: ""

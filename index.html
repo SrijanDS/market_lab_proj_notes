@@ -2,38 +2,54 @@
 layout: default
 title: Market Lab Notes
 home: true
+description: I tested a two-number rule on 445 Indian IPOs. The grey market premium told most of the story. Methods, code and old data.
 ---
-<section class="intro">
-  <h1>Simple market rules, tested on old data</h1>
-  <p>I build small rule-based tools for Indian markets, test them on past data and write up what worked, what didn't and how I built them. All the code is open.</p>
-  <span class="tag">Learning project · not investment advice</span>
+<section class="hero">
+  <h1>The grey market premium told most of the story</h1>
+  <p class="lede">I tested a simple two-number rule on 445 Indian mainboard IPOs, from 2018 to September 2026. The higher the grey market premium before listing, the better the stock opened on listing day.</p>
+
+  <figure class="board" style="margin:0">
+    <p class="board-title">Median listing-day open, by grey market premium</p>
+    <div class="viz" data-chart='{"title":"Median listing-day open by GMP band","rule":{"before":3,"label":"The rule starts here: GMP 15% or more"},"rows":[
+      {"label":"0 or below","value":-3.2,"tip":"74 IPOs, 27% opened above issue price"},
+      {"label":"0–10%","value":2.8,"tip":"128 IPOs, 60% opened above issue price"},
+      {"label":"10–15%","value":11.8,"tip":"47 IPOs, 85% opened above issue price"},
+      {"label":"15–25%","value":16.8,"tip":"48 IPOs, 88% opened above issue price"},
+      {"label":"25–50%","value":34.1,"tip":"91 IPOs, all opened above issue price"},
+      {"label":"50% and up","value":77.2,"tip":"57 IPOs, all opened above issue price"}]}'></div>
+    <figcaption class="board-note">Move from issue price to the listing-day open. 192 IPOs passed the rule, and 97% of them opened higher. See the <a href="{{ '/ipo-listing-gains/results' | relative_url }}">full results</a>.</figcaption>
+  </figure>
+
+  <div class="actions">
+    <a class="button" href="{{ '/ipo-listing-gains/' | relative_url }}">Read the IPO study</a>
+    <a href="{{ '/ipo-listing-gains/checker' | relative_url }}">Look up a past IPO</a>
+  </div>
+  <p class="small-note">A learning project on old data. Not investment advice.</p>
 </section>
 
 <h2>Projects</h2>
-<div class="cards">
-  <a class="card main" href="{{ '/ipo-listing-gains/' | relative_url }}">
-    <span class="status">All 6 parts out</span>
-    <h3>IPO listing gains</h3>
-    <p>Can two numbers known on the last day of bidding, the grey market premium and QIB demand, tell which IPOs open well on listing day?</p>
-    <div class="progress" aria-hidden="true"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i></div>
-    <span class="button">Open the study →</span>
-  </a>
-  <div class="card soon">
-    <span class="status">Coming later</span>
-    <h3>Quant portfolio notes</h3>
-    <p>Factor-style portfolio rules and how often to rebalance, tested on old data.</p>
-  </div>
-  <div class="card soon">
-    <span class="status">Coming later</span>
-    <h3>SME IPO notes</h3>
-    <p>How SME IPOs differ from mainboard ones, and what the data says.</p>
-  </div>
-</div>
+<ul class="projects">
+  <li><a href="{{ '/ipo-listing-gains/' | relative_url }}">
+    <span class="p-name">IPO listing gains</span>
+    <span class="p-desc">Can the grey market premium and QIB demand on the last day of bidding tell which IPOs open well?</span>
+    <span class="p-status">6 parts, open</span>
+  </a></li>
+  <li><span class="later">
+    <span class="p-name">Quant portfolio notes</span>
+    <span class="p-desc">Factor-style portfolio rules and how often to rebalance, tested on old data.</span>
+    <span class="p-status">Coming later</span>
+  </span></li>
+  <li><span class="later">
+    <span class="p-name">SME IPO notes</span>
+    <span class="p-desc">How SME IPOs differ from mainboard ones, and what the data says.</span>
+    <span class="p-status">Coming later</span>
+  </span></li>
+</ul>
 
 <h2>Latest</h2>
 <ul class="parts">
-  <li><a href="{{ '/ipo-listing-gains/checker' | relative_url }}"><span>Rule checker: look up any past IPO</span><span class="go">Open →</span></a></li>
-  <li><a href="{{ '/ipo-listing-gains/how-the-agent-works' | relative_url }}"><span>How the agent works: an AI checklist on a schedule</span><span class="go">Read →</span></a></li>
-  <li><a href="{{ '/ipo-listing-gains/results' | relative_url }}"><span>Results: 192 of 445 IPOs passed, and 97% of those opened higher</span><span class="go">Read →</span></a></li>
-  <li><a href="{{ '/ipo-listing-gains/rejected-rules' | relative_url }}"><span>Rejected rules: what I tested and dropped</span><span class="go">Read →</span></a></li>
+  <li><a href="{{ '/ipo-listing-gains/checker' | relative_url }}"><span>Rule checker: look up any past IPO</span><span class="go">Open</span></a></li>
+  <li><a href="{{ '/ipo-listing-gains/how-the-agent-works' | relative_url }}"><span>How the agent works: an AI checklist on a schedule</span><span class="go">Read</span></a></li>
+  <li><a href="{{ '/ipo-listing-gains/results' | relative_url }}"><span>Results: by year, by GMP band, and every loss</span><span class="go">Read</span></a></li>
+  <li><a href="{{ '/ipo-listing-gains/rejected-rules' | relative_url }}"><span>Rejected rules: what I tested and dropped</span><span class="go">Read</span></a></li>
 </ul>
