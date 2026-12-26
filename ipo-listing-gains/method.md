@@ -45,8 +45,3 @@ Otherwise it **fails**. The outcome measured is the **listing-day open price ver
 - **Costs aren't modelled:** brokerage, taxes and the cost of locking up money during bidding are ignored.
 - **QIB gaps:** for a few IPOs, QIB was looked up by hand; elsewhere it was inferred from total subscription.
 - **Cut-off:** results only include IPOs that listed at least 3 months before publication.
-
-## What comes next
-
-- [Results](results): how the rule did, by year and by GMP band, including the cases that lost money.
-- [Rejected rules](rejected-rules): variations that were tested and dropped.

@@ -96,7 +96,7 @@
         var t = document.createElement('span'); t.className = 'ttl'; t.textContent = p[1];
         a.appendChild(d); a.appendChild(t); return a;
       }
-      if (i > 1) pager.appendChild(link(parts[i - 1], 'Previous', 'prev'));
+      if (i > 0) pager.appendChild(link(parts[i - 1], 'Previous', 'prev'));
       if (i < parts.length - 1) pager.appendChild(link(parts[i + 1], i === 0 ? 'Start here' : 'Next', 'next'));
       pager.hidden = false;
     })();
