@@ -1,6 +1,6 @@
 # Roadmap
 
-What's done, what's next, and how the site is updated. Everything here follows the ground rules on the [home page](https://srijands.github.io/market_lab_proj_notes/): no live calls, price data at least 3 months old, no personal results.
+What's done, what's next, and how the site is updated. Everything here follows the rules in the [disclaimer](https://srijands.github.io/market_lab_proj_notes/DISCLAIMER): no live calls, price data at least 3 months old, no personal results.
 
 ## Phase 1: IPO listing gains (done)
 

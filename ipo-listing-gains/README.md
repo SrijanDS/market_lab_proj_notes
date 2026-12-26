@@ -13,12 +13,12 @@ I measure each IPO by its listing-day open price against its issue price. The ba
 ## The parts
 
 <ul class="parts">
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/method"><span>Method: the rule, the data and where it can go wrong</span><span class="go">Read</span></a></li>
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/backtest/"><span>Backtest code: rebuild the results yourself</span><span class="go">Read</span></a></li>
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results"><span>Results: how the rule did by year and by GMP band</span><span class="go">Read</span></a></li>
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/rejected-rules"><span>Rejected rules: what I tested and dropped</span><span class="go">Read</span></a></li>
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/how-the-agent-works"><span>How the agent works: running the checklist on a schedule</span><span class="go">Read</span></a></li>
-  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/checker"><span>Rule checker: look up any past IPO</span><span class="go">Open</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/method"><span>Method: the rule, the data and where it can go wrong</span> <span class="go">Read</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/backtest/"><span>Backtest code: rebuild the results yourself</span> <span class="go">Read</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/results"><span>Results: how the rule did by year and by GMP band</span> <span class="go">Read</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/rejected-rules"><span>Rejected rules: what I tested and dropped</span> <span class="go">Read</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/how-the-agent-works"><span>How the agent works: running the checklist on a schedule</span> <span class="go">Read</span></a></li>
+  <li><a href="https://srijands.github.io/market_lab_proj_notes/ipo-listing-gains/checker"><span>Rule checker: look up any past IPO</span> <span class="go">Open</span></a></li>
 </ul>
 
 Every result uses IPOs that listed at least 3 months earlier, up to 24 September 2026.

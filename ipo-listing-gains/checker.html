@@ -3,7 +3,7 @@ layout: default
 title: Rule checker
 ---
 <h1>Rule checker</h1>
-<p>Look up any of the 445 past IPOs in this study and see whether it passed the rule, and how IPOs in the same GMP band did. It only covers IPOs that listed at least 3 months ago. It can't check a current or upcoming IPO, on purpose. It shows how each IPO's GMP band did, not the IPO's own listing price, because the price data isn't shared here.</p>
+<p>Look up any of the 445 past IPOs in this study and see whether it passed the rule, and how IPOs in the same GMP band did. It only covers IPOs that listed at least 3 months ago. It can't check a current or upcoming IPO, on purpose. For each IPO it shows how its GMP band did, not its own listing-day result. Passing the rule doesn't guarantee a gain; the <a href="results">results</a> list every pick that didn't open higher.</p>
 
 <label class="search-label" for="q">Search a past IPO</label>
 <input id="q" class="search" type="search" placeholder="Type a name, e.g. Zomato" autocomplete="off">
@@ -52,6 +52,7 @@ title: Rule checker
       facts.appendChild(el("li", qibOk ? "ok" : "no", "QIB " + r.qib.toFixed(1) + "x " + (qibOk ? "(10x or more)" : "(under 10x)")));
       li.appendChild(facts);
       if (b) li.appendChild(el("p", "check-band", "In the " + b.label + " band, " + b.prof + " of " + b.n + " IPOs opened above their issue price, with a median of " + b.med + "."));
+      if (pass) li.appendChild(el("p", "check-band", "Passing doesn't guarantee a gain: 6 of the 192 IPOs that passed didn't open higher. The results page lists them."));
       li.appendChild(el("p", "check-src", "GMP source: " + r.src));
       list.appendChild(li);
     });
